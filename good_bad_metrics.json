@@ -1,0 +1,238 @@
+{
+  "cases": [
+    {
+      "D_Mpc": 3.91,
+      "N": 34,
+      "R_HI_kpc": 10.81,
+      "Rmax_kpc": 10.23,
+      "Rmin_kpc": 0.85,
+      "SBeff_Lsun_pc2": 15.88,
+      "T": 9,
+      "Vflat_catalog_kms": 66.4,
+      "category": "Gas-rich dwarf: lower residual",
+      "e_D_Mpc": 0.2,
+      "fit_scores": {
+        "fixed": {
+          "filter": {
+            "chi2_data": 4068.0494999013104,
+            "chi2_per_row": 119.64851470297971,
+            "saved_penalty": 0.0
+          },
+          "nfw": {
+            "chi2_data": 1136.9777158944305,
+            "chi2_per_row": 33.44052105571854,
+            "saved_penalty": 70.28792747560749
+          }
+        },
+        "profile": {
+          "filter": {
+            "chi2_data": 65.33569594874982,
+            "chi2_per_row": 1.9216381161397005,
+            "saved_penalty": 10.109179140639307
+          },
+          "nfw": {
+            "chi2_data": 1036.7339469737688,
+            "chi2_per_row": 30.4921749109932,
+            "saved_penalty": 112.19909346025048
+          }
+        }
+      },
+      "lambda_p_kpc": 0.20704142660590627,
+      "name": "IC2574",
+      "split": "test"
+    },
+    {
+      "D_Mpc": 18.0,
+      "N": 10,
+      "R_HI_kpc": 20.84,
+      "Rmax_kpc": 19.05,
+      "Rmin_kpc": 1.74,
+      "SBeff_Lsun_pc2": 1573.37,
+      "T": 5,
+      "Vflat_catalog_kms": 174.0,
+      "category": "Extended spiral: lower residual",
+      "e_D_Mpc": 2.5,
+      "fit_scores": {
+        "fixed": {
+          "filter": {
+            "chi2_data": 7.634868348706448,
+            "chi2_per_row": 0.7634868348706447,
+            "saved_penalty": 0.0
+          },
+          "nfw": {
+            "chi2_data": 9.08733526868652,
+            "chi2_per_row": 0.9087335268686519,
+            "saved_penalty": 0.4561299458557245
+          }
+        },
+        "profile": {
+          "filter": {
+            "chi2_data": 5.97851716120078,
+            "chi2_per_row": 0.597851716120078,
+            "saved_penalty": 0.02556919153047412
+          },
+          "nfw": {
+            "chi2_data": 7.855013317798988,
+            "chi2_per_row": 0.7855013317798988,
+            "saved_penalty": 1.1849248819202343
+          }
+        }
+      },
+      "lambda_p_kpc": 0.5911409405913529,
+      "name": "NGC3893",
+      "split": "train"
+    },
+    {
+      "D_Mpc": 78.6,
+      "N": 36,
+      "R_HI_kpc": 43.44,
+      "Rmax_kpc": 41.93,
+      "Rmin_kpc": 0.62,
+      "SBeff_Lsun_pc2": 571.26,
+      "T": 6,
+      "Vflat_catalog_kms": 269.4,
+      "category": "Resolution / two minima",
+      "e_D_Mpc": 11.8,
+      "fit_scores": {
+        "fixed": {
+          "filter": {
+            "chi2_data": 198.4498594586715,
+            "chi2_per_row": 5.512496096074209,
+            "saved_penalty": 0.0
+          },
+          "nfw": {
+            "chi2_data": 171.20857029693084,
+            "chi2_per_row": 4.75579361935919,
+            "saved_penalty": 4.7295347892960375
+          }
+        },
+        "profile": {
+          "filter": {
+            "chi2_data": 130.9779089131124,
+            "chi2_per_row": 3.6382752475864555,
+            "saved_penalty": 6.740512614742567
+          },
+          "nfw": {
+            "chi2_data": 171.08393509513635,
+            "chi2_per_row": 4.752331530420454,
+            "saved_penalty": 4.028948165949769
+          }
+        }
+      },
+      "fixed_nuisance_lambda_scan_minima": [
+        {
+          "a0_m_s2": "1.0422453e-10",
+          "delta_chi2": 17.58741060309933,
+          "rival_chi2": 151.6024363910048,
+          "rival_index": 15,
+          "rival_lambda_kpc": 0.0027151078511176256,
+          "winner_chi2": 134.01502578790547,
+          "winner_index": 73,
+          "winner_lambda_kpc": 0.8200669013191891
+        },
+        {
+          "a0_m_s2": "1.3896604e-10",
+          "delta_chi2": 17.68914915703948,
+          "rival_chi2": 182.49287169308522,
+          "rival_index": 86,
+          "rival_lambda_kpc": 2.9493430744809443,
+          "winner_chi2": 164.80372253604574,
+          "winner_index": 3,
+          "winner_lambda_kpc": 0.0008330494245340519
+        }
+      ],
+      "lambda_p_kpc": 1.3665288930007262,
+      "name": "UGC11455",
+      "split": "test"
+    },
+    {
+      "D_Mpc": 14.4,
+      "N": 18,
+      "R_HI_kpc": 12.15,
+      "Rmax_kpc": 19.53,
+      "Rmin_kpc": 0.63,
+      "SBeff_Lsun_pc2": 2709.13,
+      "T": 2,
+      "Vflat_catalog_kms": 218.9,
+      "category": "Central-excess miss",
+      "e_D_Mpc": 0.66,
+      "fit_scores": {
+        "fixed": {
+          "filter": {
+            "chi2_data": 342.8899508794366,
+            "chi2_per_row": 19.049441715524253,
+            "saved_penalty": 0.0
+          },
+          "nfw": {
+            "chi2_data": 19.823384311240872,
+            "chi2_per_row": 1.1012991284022706,
+            "saved_penalty": 2.5469024373787796
+          }
+        },
+        "profile": {
+          "filter": {
+            "chi2_data": 43.07183970628346,
+            "chi2_per_row": 2.3928799836824144,
+            "saved_penalty": 10.980000337695525
+          },
+          "nfw": {
+            "chi2_data": 9.415648961977475,
+            "chi2_per_row": 0.5230916089987486,
+            "saved_penalty": 6.998528038007997
+          }
+        }
+      },
+      "lambda_p_kpc": 0.39080455882727716,
+      "name": "NGC7814",
+      "split": "test"
+    },
+    {
+      "D_Mpc": 9.9,
+      "N": 28,
+      "R_HI_kpc": 35.06,
+      "Rmax_kpc": 54.59,
+      "Rmin_kpc": 0.72,
+      "SBeff_Lsun_pc2": 1383.02,
+      "T": 4,
+      "Vflat_catalog_kms": 179.0,
+      "category": "Declining-outer-curve miss",
+      "e_D_Mpc": 0.3,
+      "fit_scores": {
+        "fixed": {
+          "filter": {
+            "chi2_data": 22144.56076821802,
+            "chi2_per_row": 790.8771702935007,
+            "saved_penalty": 0.0
+          },
+          "nfw": {
+            "chi2_data": 1637.3606264898965,
+            "chi2_per_row": 58.47716523178202,
+            "saved_penalty": 10.067635116184523
+          }
+        },
+        "profile": {
+          "filter": {
+            "chi2_data": 213.35641195228533,
+            "chi2_per_row": 7.619871855438761,
+            "saved_penalty": 13.244363917785915
+          },
+          "nfw": {
+            "chi2_data": 58.01846736025783,
+            "chi2_per_row": 2.0720881200092083,
+            "saved_penalty": 11.954611385673807
+          }
+        }
+      },
+      "lambda_p_kpc": 1.390602580575219,
+      "name": "NGC5055",
+      "split": "train"
+    }
+  ],
+  "lambda_p_convention": "SPARC catalogue scale G(0.5 L_3.6 + 1.33 M_HI)/(2*pi*sqrt(2)*V_f^2), using stored nominal catalogue quantities; not fitted lambda nor a0-dependent for fixed catalogue quantities.",
+  "nominal_baryons": "Catalog gas signed speed; stellar disk/spheroid scaled by nominal M/L 0.5/0.7; signed square-root of summed signed v^2.",
+  "observational_source": "Lelli, McGaugh & Schombert 2016, AJ 152, 157; https://doi.org/10.3847/0004-6256/152/6/157; SPARC catalog and rotation mass models",
+  "profile_filter_a0_m_s2": "1.3896604e-10",
+  "scope": "Illustrative archived fits on identical included rows, equivalent catalog-deprojected velocity frame, no refit or independent prediction. Photometry is not gas surface density.",
+  "source_archive_sha256": "a0bf30c5d746a1dab0dadcbda5be37713192cf17f8bbbc9f3aa724036917b1bc",
+  "ugc11455_scan": "Fixed nuisance length scans at two acceleration anchors; not the saved profiled velocity curves, and alternate scan velocities were not saved."
+}

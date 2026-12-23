@@ -1,0 +1,46 @@
+{
+  "mass_msun": 100000000000.0,
+  "plummer_kpc": 2.5,
+  "z": 0.0,
+  "omega_m": 0.307,
+  "H0_km_s_Mpc": 67.4,
+  "a0_m_s2": 1.3895971748594678e-10,
+  "lambda_kpc": 1.1271261109927069,
+  "V_inf_kms": 207.23037950652864,
+  "alpha": 0.11253953951963826,
+  "smoothing_scale": 1.0,
+  "quadrature_nodes": 18,
+  "kernel_extent_lambda": 44.0,
+  "scope": "isolated spherical weak-field numerical diagnostic, not interval proof",
+  "radial_rows": [
+    {
+      "r_kpc": 0.0,
+      "v_baryon_kms": 0.0,
+      "v_unfiltered_kms": 0.0,
+      "v_post_kms": 0.0,
+      "v_split_kms": 0.0
+    },
+    {
+      "r_kpc": 0.5,
+      "v_baryon_kms": 80.55121539796552,
+      "v_unfiltered_kms": 88.71505140219075,
+      "v_post_kms": 81.71088693767261,
+      "v_split_kms": 82.65563266846526
+    },
+    {
+      "r_kpc": 2.5,
+      "v_baryon_kms": 246.62926560985358,
+      "v_unfiltered_kms": 258.8734795430599,
+      "v_post_kms": 254.26129285526721,
+      "v_split_kms": 256.67420800598876
+    },
+    {
+      "r_kpc": 10.0,
+      "v_baryon_kms": 198.1711395692204,
+      "v_unfiltered_kms": 252.50076905264876,
+      "v_post_kms": 249.00426548229072,
+      "v_split_kms": 250.5837040127775
+    }
+  ],
+  "max_refinement_difference_kms": 1.4210854715202004e-13
+}

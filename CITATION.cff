@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the manuscript."
+title: "A Hubble-Scale Test of Dark Matter: Galactic Gravity, Halo Equilibria, and Formation Limits"
+authors:
+  - family-names: Abelli
+    given-names: Jason
+version: "1.2.4"
+date-released: 2026-12-22
+repository-code: "https://github.com/Jaybell31/hubble-scale-dark-matter"
+type: software
+preferred-citation:
+  type: manuscript
+  title: "A Hubble-Scale Test of Dark Matter: Galactic Gravity, Halo Equilibria, and Formation Limits"
+  authors:
+    - family-names: Abelli
+      given-names: Jason
+  year: 2026
+  version: "1.2.4"
+  url: "https://github.com/Jaybell31/hubble-scale-dark-matter"

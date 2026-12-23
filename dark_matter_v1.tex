@@ -1,0 +1,744 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\usepackage{xcolor,placeins}
+\hypersetup{pdftitle={A Hubble-Scale Test of Dark Matter},pdfauthor={Jason Abelli},pdfsubject={Galactic gravity, halo equilibria, formation limits}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\vx}{\mathbf v}
+\newcommand{\R}{r_M}
+\newcommand{\kb}{K_\lambda}
+\newcommand{\ph}{\Phi}
+\newcommand{\rf}{\rho_{\rm f}}
+\newcommand{\src}{\rho_{\rm eq}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\title{A Hubble-Scale Test of Dark Matter: Galactic Gravity, Halo Equilibria, and Formation Limits}
+\author{Jason Abelli\\[-1pt]\small Independent Researcher $\cdot$ \href{mailto:jasonabelli@hotmail.com}{jasonabelli@hotmail.com}}
+\date{22 December 2026 $\cdot$ Version 1.2.4}
+\begin{document}
+\maketitle
+\begin{abstract}
+The apparent-horizon scale $cH(z)$ motivates a cross-scale hypothesis connecting galactic gravity to cosmological dynamics. We test its galactic end using a fixed-coefficient weak-field relation between baryonic mass, asymptotic rotation speed and smoothing length, $\lambda V_\infty^2=\alpha GM_b$, with $\alpha=(2\pi\sqrt2)^{-1}$. A zero-safe quasi-linear flux has the sharp global modulus $|\mathbf f(\mathbf g_2)-\mathbf f(\mathbf g_1)|\le\sqrt{2a_0|\mathbf g_2-\mathbf g_1|}$. The squared spatial resolvent excludes ordinary single-stage scalar spectral mixtures but does not identify the number of stages or their causal clocks. For uniform baryon balls of radius $0<R_b\le3\lambda/4$, post-filtering forces a central density minimum incompatible with a nonnegative stationary isotropic material halo. A distinct split-filter ordering has a central volume peak for smooth presmoothed cores; at $R_b=\lambda/3$ its dimensionless projected phantom column has $S''(0)<-6.80$, certified with analytic tails and outward intervals. Untruncated finite-anisotropy-radius particle realizations also face an outer-boundary obstruction.
+In a descriptive four-bin MUSE-DARK III comparison, the Hubble-rate shape at the higher fixed acceleration anchor (approximately $2cH_0/(3\pi)$) gives $\chi^2=4.063$, within $0.138$ of its free-amplitude minimum, against $245.902$ and $538.035$ for similarly anchored future-horizon and constant prescriptions. Conversely, in the saved 153-galaxy SPARC profiled fits NFW outperforms the isolated filter (with two additional halo parameters per galaxy, and nuisance parameters profiled in both); the subset advantage reverses after penalties. KiDS sensitivity to a $0.1$ Mpc softened environmental component motivates an independent external-field test, not a measured taper. An assumed $a_0\propto H$ predicts $\lambda\propto H^{-1/2}$ at fixed mass while a conditional early-radiation limit and vacuum-exchange positivity obstruction delimit any cosmological completion. We provide explicit falsifiers, standalone Python and interval verification, and a roadmap for dynamical dark energy and continuum/quantum gravity. No completed dark-sector identification, covariant theory, or full cosmological fit is claimed.
+\end{abstract}
+
+\section{Field equation and observational hypotheses}
+Write $\R=\sqrt{GM_b/a_0}$, $a=\lambda/\R$ and $\mathbf g_N=-\nabla\Phi_b$, where $M_b$ is baryonic mass, $a_0>0$ is an acceleration, $\lambda>0$ is a physical length, and $\Delta\Phi_b=4\pi G\rho_b$. In SI units the potential has units m$^2$ s$^{-2}$, density kg m$^{-3}$, $G$ m$^3$ kg$^{-1}$ s$^{-2}$, and $k$ m$^{-1}$ (angular wavenumber). Our convention is $\Delta\mapsto-k^2$; the total potential is $\Phi=\Phi_b+\Phi_M$ and the physical acceleration is $-\nabla\Phi$. An additive constant in the potential is immaterial to the force. We consider a filtered version of the quasi-linear source of Milgrom \cite{mond},
+\begin{equation}
+4\pi G\src=-\nabla\cdot[(\nu-1)\mathbf g_N],\qquad
+\nu-1=\frac{1}{\exp\sqrt{|\mathbf g_N|/a_0}-1},\qquad
+(1-\lambda^2\Delta)^2\Delta\Phi_M=4\pi G\src.\label{eq:field}
+\end{equation}
+At a zero of $\mathbf g_N$ define the flux $\mathbf f=(\nu-1)\mathbf g_N=0$ continuously. For $q=\sqrt{|\mathbf g_N|/a_0}>0$ its magnitude is
+$|\mathbf f|=\sqrt{a_0|\mathbf g_N|}\,q/(e^q-1)\le\sqrt{a_0|\mathbf g_N|}$.
+This root form removes any need to divide by a vanishing field; the divergence is interpreted weakly at a zero. In fact the flux has the sharp global modulus
+\begin{equation}
+ |\mathbf f(\mathbf g_2)-\mathbf f(\mathbf g_1)|\le\sqrt{2a_0|\mathbf g_2-\mathbf g_1|}.\label{eq:sharp-flux}
+\end{equation}
+To prove it, put $\mathbf u(\mathbf g)=\mathbf g/\sqrt{|\mathbf g|}$ (zero at the origin) and $\mathbf f=\sqrt{a_0}\,\mathcal P(\mathbf u)$, where $\mathcal P(\mathbf u)=\mathbf u\,q/(e^q-1)$, $q=|\mathbf u|/\sqrt{a_0}$. Its tangential derivative lies between zero and one; its radial derivative is $2q/(e^q-1)-q^2e^q/(e^q-1)^2$. The latter is at least $-1$ by $4\sinh^2(q/2)\ge q^2$. Writing $B=e^q-1$, the difference between one and the radial derivative has numerator $(B-q)^2+q^2B\ge0$. Thus $\mathcal P$ is globally 1-Lipschitz, with the continuous derivative extension at zero. If $|\mathbf g_1|=a_1^2$, $|\mathbf g_2|=a_2^2$ and $c_\theta$ is their angle cosine, then
+\begin{align*}
+4|\mathbf g_2-\mathbf g_1|^2-|\mathbf u_2-\mathbf u_1|^4
+&=(a_1-a_2)^2[3(a_1+a_2)^2+4a_1a_2c_\theta]\\
+&\quad+4a_1^2a_2^2(1-c_\theta^2)\ge0 .
+\end{align*}
+Equality in the auxiliary square-root-field inequality occurs for equal-magnitude antipodal fields; the flux inequality is strict there at nonzero magnitude, but as the magnitude tends to zero, $\mathcal P$ tends to the identity, proving that the sharp constant in (\ref{eq:sharp-flux}) cannot be reduced. This is a flux modulus, not differentiability of $\mathbf f$ at a zero or a Hessian convergence theorem.
+
+A second useful exact subtraction follows from $q/(e^q-1)=z\coth z-z$ at $z=q/2$, and $1\le z\coth z\le1+z^2/3$. The latter bounds follow from the nonnegative power-series coefficients of $z\cosh z-\sinh z$ and $(1+z^2/3)\sinh z-z\cosh z$. Thus, globally,
+\[
+\mathbf f(\mathbf g)=\sqrt{a_0}\,\mathbf u(\mathbf g)-\tfrac12\mathbf g+\mathbf E(\mathbf g),
+\quad \mathbf E\parallel\mathbf g,\quad
+0\le |\mathbf E|\le\frac{|\mathbf g|^{3/2}}{12\sqrt{a_0}},
+\]
+with $\mathbf E$ oriented along $\mathbf g$ or zero. For matched background subtraction, retain the exact linear $-\delta\mathbf g/2$ term before enclosing the remaining difference. This is a globally bounded remainder, not a replacement of the full nonlinear source.
+A change in the calibration can also be bounded before forming a residual. For $b_0=\sqrt{a_0}$ and fixed nonzero field $\mathbf g$, differentiating $\mathbf f_{b_0^2}$ in $b_0$ gives magnitude at most $\sqrt{|\mathbf g|}$, since $q^2 e^q/(e^q-1)^2\le1$. Therefore
+\[
+ |\mathbf f_{a_2}(\mathbf g)-\mathbf f_{a_1}(\mathbf g)|
+ \le\sqrt{|\mathbf g|}\,|\sqrt{a_2}-\sqrt{a_1}|.
+\]
+This bound extends continuously to zero and is sharp in the small-field limit. When both field and acceleration scale change, apply the triangle inequality in either order and take the smaller bound. A fixed-$a_0$ modulus alone cannot control a changing cosmological calibration.
+
+The baryons gravitate separately. The unfiltered source follows the QUMOND construction; the equal-length second-gradient operator is prior art \cite{lazar}. Their specific combination and the scoped tests below are the subject of this work. On flat slices the effective density is $\rf=\kb*\src$ with $\kb(s)=e^{-s/\lambda}/(8\pi\lambda^3)$, whose Fourier multiplier is $(1+\lambda^2 k^2)^{-2}$. For $x=s/\lambda$ define $F_j=1-e^{-x}\sum_{i=0}^{j-1}x^i/i!$. The enclosed fraction $F_3$ and the tidal coefficient $F_4=F_3-xF_3'/3$ differ. On a flat expanding background of scale factor $A$, $h_{\mu\nu}=g_{\mu\nu}+u_\mu u_\nu$ with $u^2=-1$. Projecting both derivatives gives
+\[
+h^{\mu\alpha}\nabla_\alpha(h_\mu{}^\beta\nabla_\beta f)
+=h^{\mu\nu}\nabla_\mu\nabla_\nu f+(\nabla\cdot u)\dot f=A^{-2}\nabla^2 f .
+\]
+This specifies a rest-space operator, leaving its dynamical completion open.
+
+For a constant external field with a bounded perturbation $\delta\mathbf g$, let $\delta\mathbf f=\mathbf f(\mathbf g_{\rm ext}+\delta\mathbf g)-\mathbf f(\mathbf g_{\rm ext})$ at fixed $a_0$. Integration in the weak sense gives $\delta\rho_f=-(\nabla K_\lambda)*\delta\mathbf f/(4\pi G)$. Since $\int\nabla K_\lambda\,\dd^3x=0$ and $\|\nabla K_\lambda\|_1=1/\lambda$, Eq.~(\ref{eq:sharp-flux}) gives
+\[
+ \|\delta\rho_f\|_\infty\le
+ \frac{\sqrt{2a_0\|\delta\mathbf g\|_\infty}}{4\pi G\lambda}.
+\]
+If $\delta\mathbf g$ is globally spatially Lipschitz with constant $L_g$, subtract $\delta\mathbf f$ at the evaluation point inside the convolution. The weighted kernel norm $\int|\nabla K_\lambda|s^{1/2}\dd^3x=15\sqrt\pi/(16\sqrt\lambda)$ yields the alternative bound $|\delta\rho_f|\le(15\sqrt\pi/16)\sqrt{2a_0 L_g/\lambda}/(4\pi G)$. A uniform perturbation has exactly zero filtered density residual under these assumptions; this is not an imposed force-boundary condition.
+
+For an isolated source, $V_\infty^4=GM_b a_0$. Setting $a=1/(2\pi\sqrt 2)$ eliminates $a_0$ from $\lambda V_\infty^2=GM_b/(2\pi\sqrt2)$. A finite-radius velocity and an inferred smoothing length test additional assumptions about mass, geometry and attainment of the asymptote.
+
+
+
+\section{What the static response does and does not identify}
+Let $x=\lambda^2 k^2$ and $T(x)=(1+x)^{-2}$. Consider a normalized
+nonnegative measure $\nu$ on $t\ge0$ and a fixed scalar, momentum-independent
+source and readout,
+$T_\nu(x)=\int(1+tx)^{-1}\dd\nu(t)$. If it reproduces $T$, the
+first two Taylor coefficients require $\mathbb E t=2$ and
+$\mathbb E t^2=3$ (the right derivatives at zero recover the moments by
+monotone limits). This is incompatible with
+$\mathbb E t^2\ge(\mathbb E t)^2$. At the same first moment Jensen's
+inequality even gives
+\[
+ T_\nu(x)-T(x)\ge\frac{x^2}{(1+2x)(1+x)^2}>0\quad(x>0).
+\]
+Nor can a finite-total-variation signed scalar measure on $t\ge0$
+reproduce this function on the whole positive axis. Both expressions
+are holomorphic off the negative real axis. At $z=-1+i\varepsilon$,
+\[
+ |1+tz|^2=(1+\varepsilon^2)
+ \left(t-\frac{1}{1+\varepsilon^2}\right)^2+
+ \frac{\varepsilon^2}{1+\varepsilon^2}.
+\]
+Thus $|T_\nu(z)|\le\|\nu\|_{\rm TV}\sqrt{1+\varepsilon^2}/\varepsilon$,
+whereas $|T(z)|=\varepsilon^{-2}$; analytic continuation contradicts
+equality as $\varepsilon\downarrow0$. This excludes the stated ordinary
+scalar mixtures, not generalized distributions, momentum-dependent
+ports, or sequential response operators. Related restrictions for
+rational Euclidean propagators are known from reflection positivity
+\cite{arici}; we do not identify this static spatial filter with a
+quantum two-point function.
+
+\textbf{Stage ambiguity.} Consider a positive mixture of $m$ sequential
+scalar stages $\mathbb E\prod_{i=1}^m(1+t_i x)^{-1}$, $t_i\ge0$.
+Writing its expansion as $1-A_1 x+A_2 x^2+\cdots$, $S=\sum_i t_i$,
+one has
+\[
+ A_2-\frac{m+1}{2m}A_1^2
+ =\frac{m+1}{2m}\operatorname{Var}(S)
+ +\tfrac12\mathbb E\sum_i(t_i-S/m)^2.
+\]
+For $m=2$, matching $(A_1,A_2)=(2,3)$ saturates both nonnegative
+terms: $t_1=t_2=1$ almost surely. The same coefficients do not identify
+a microscopic stage count. For any integer $m\ge3$, choose a common
+within-path value $t\sim\mathrm{Beta}(2,m-2)$; the substitution
+$u=t(1+x)/(1+tx)$ in the normalized beta integral gives exactly
+\[
+ \frac{\int_0^1 t(1-t)^{m-3}(1+tx)^{-m}\dd t}{B(2,m-2)}
+  =(1+x)^{-2} .
+\]
+A deterministic three-stage choice $(4/3,1/3,1/3)$ instead matches only
+the two leading coefficients: its cubic coefficient is $-112/27$
+rather than $-4$, and $T(1)=27/112$ rather than $1/4$.
+
+\textbf{A conditional second observable.} If each sequential stage
+has in addition an independently fixed, common clock $\tau_m>0$,
+a Laplace variable $s$ enters as $1+tx+\tau_m s$. For the beta mixture,
+$H_m(x,s)=c^{-(m-2)}(c+x)^{-2}$, $c=1+\tau_ms$.
+The mean impulse-response delay, normalized to its zero-wavenumber value, is (with $s=0$ denoting zero Laplace frequency, not elapsed time zero)
+\[
+ \frac{-\partial_s\log H_m(x,0)}{-\partial_s\log H_m(0,0)}
+ =1-\frac{2x}{m(1+x)}.
+\]
+At $x=1$ this gives $1/2$ and $2/3$ for two and three stages,
+respectively. The clock assumption matters: correlated clocks
+$\tau(t)=t\tau$ give $H=(1+x+\tau s)^{-2}$ for every $m$,
+so even this discrimination disappears. Independently specified
+time response and spatial ports are required. No causal dynamics,
+field ontology or stage count is established by this static fit.
+
+\section{Spherical model and the central test}
+Use units $G=M_b=\R=1$ and write $b$ for the Plummer radius. The baryon mass fraction is $B_b(r)=r^3/(r^2+b^2)^{3/2}$. Let
+\begin{equation}
+ M_b^{\rm eq}(r)=\frac{B_b(r)}{\exp(\sqrt{B_b(r)}/r)-1}.
+\end{equation}
+Here the subscript on $M_b^{\rm eq}$ labels the profile. In the matched calculation the same $b$ determines this source and the baryon force. A control holds the source at $b=0$ and softens only the baryon force. With $m=4\pi\rf$ and shell coordinates $u=r/a$, $v=s/a$, integration of the exponential kernel over solid angle gives
+\begin{align}
+ m(r)&=\int_0^\infty\frac{(1+|u-v|)e^{-|u-v|}-(1+u+v)e^{-u-v}}{4a^3uv}\,\dd M_b^{\rm eq}(s),\\
+ \ph'(r)&=\frac{B_b(r)+\int_0^r m(s)s^2\dd s}{r^2}.
+\end{align}
+The shell numerator also equals $\int_{|u-v|}^{u+v} t e^{-t}\dd t\ge0$.
+Using the integral rather than subtracting two nearly equal exponential terms avoids cancellation. At $u=0$ the full shell kernel tends to $e^{-v}/(2a^3)$, with the symmetric $v=0$ limit and double-origin limit $1/(2a^3)$; no artificial radial exclusion is required.
+The enclosed smoothed shell fraction at $u=v=1$ is $(9e^{-2}-1)/4=0.05450439$ by direct integration. Our calculations use this corrected primitive. The older value $0.20300292$ fails differentiation.
+
+\textbf{Central curvature and a verified special case.} Applying the radial Laplacian of the kernel at zero and then integrating by parts gives
+\begin{equation}
+ 6a^5m''(0)=\int_0^\infty e^{-y}(1-2/y)\,\dd M_b^{\rm eq}(ay)
+ =\int_0^\infty M_b^{\rm eq}(ay)e^{-y}(1-2/y-2/y^2)\dd y=:J_b(a).
+\end{equation}
+The endpoint term vanishes because the central mass is exponentially small for a point source and $O(r^{5/2})$ for a Plummer core. The cusp in the unfiltered extended source is integrable against the kernel Laplacian.
+
+For a point source at the proposed coefficient, set $x=r/\lambda$, $A_n=nr_M/\lambda=2\pi\sqrt{2}\,n$ and $I_j(A)=\int_0^\infty x^{-j}e^{-x-A/x}\dd x$. The enclosed-mass derivative admits a positive exponential series. Center density is proportional to $\sum nI_2$ and $\lambda^2\Delta\rho_f(0)$ to $\sum n(I_2-2I_3)$ with the same positive prefactor. Integration by parts gives $I_0=AI_2$ and $AI_3=I_1+I_2$. Cauchy--Schwarz gives $I_1^2\le I_0I_2$, so
+\[
+1-2I_3/I_2\ge 1-2/\sqrt A-2/A>1/10
+\quad (A\ge2\pi\sqrt2).
+\]
+The endpoint terms vanish and absolute weighted summability holds because of the exponential factors. Positivity and radial symmetry give a strict center minimum. The rational constant check below reproduces the $1/10$ floor. This is specific to the stated point-source coefficient. The integral $J_b(a)$ is the test for other smoothing strengths and extended baryons; a point-source threshold cannot simply be transplanted to a different source.
+\subsection{A finite compact-source obstruction}
+The central minimum at the specified filter strength is not restricted to
+the point-source idealization. Hold the total baryonic mass and
+$a=1/(2\pi\sqrt2)$ fixed and replace the point source by a uniform
+spherical ball of radius $R_b$ with $0<R_b\le3\lambda/4$. With
+$s=r/\lambda$, $\epsilon=R_b/\lambda$ and $\xi=1/a$, the enclosed
+unfiltered phantom mass in baryon-mass units is
+\[
+ \mu_b(s)=\frac{(s/\epsilon)^3}
+                  {\exp(\xi\sqrt{s}/\epsilon^{3/2})-1}
+ \quad (s\le\epsilon),\qquad
+ \mu_b(s)=\mu_p(s)=\frac{1}{\exp(\xi/s)-1}\quad(s\ge\epsilon).
+\]
+At the matching radius the enclosed masses agree. Define $K_0=(8\pi\lambda^3)^{-1}$,
+$D=\rho_f(0)/(M_bK_0)$ and $C=\lambda^2\Delta\rho_f(0)/(M_bK_0)$.
+The point-source estimate above gives $C_p>D_p/10$ and, by
+restricting the density integral to $2\le s\le4$, $D_p>2e^{-13/2}$.
+Writing $F(s)=e^{-s}(1-2/s)$, integration by parts confines the correction
+to $-\int_0^\epsilon F'(s)(\mu_b-\mu_p)\,ds$. In this range
+$0\le F'(s)\le 2(1+\epsilon)/s^2$. Dropping the favorable point term and
+substituting $t=\xi\sqrt{s}/\epsilon^{3/2}$ gives
+\[
+ C_b-C_p\ge
+ -\frac{4(1+\epsilon)\epsilon^3}{\xi^4}
+             \int_0^\infty\frac{t^3}{e^t-1}\,dt .
+\]
+The last integral is $6\zeta(4)<7$; the original coarse certificate
+$C_b>1/25000$ holds for $\epsilon\le1/3$. The following tighter
+method retains the exponential kernel weight rather than replacing it by
+its maximal value. Let $P_j=\int_0^\epsilon F'(s)\mu_j(s)\dd s$ for
+$j=b,p$. Then $C_b=C_p-P_b+P_p$, with $P_p\ge0$, and the same change of
+variables gives the exact penalty
+\[
+ P_b=\frac{4\epsilon^3}{\xi^4}\int_0^{\xi/\epsilon}
+       \frac{t^3}{e^t-1}\varphi(s)\dd t,\qquad
+ s=\frac{\epsilon^3t^2}{\xi^2},\quad
+ \varphi(s)=e^{-s}(1+s-s^2/2).
+\]
+For $0<\epsilon\le e_*$, $e_*\le4/5$, choose a fixed $T_*<\xi/e_*$. On
+$t\le T_*$, $\epsilon^3\varphi(s)$ increases in $\epsilon$, since its
+derivative is $3\epsilon^2e^{-s}(1+s-5s^2/2+s^3/2)>0$ for $s\le4/5$.
+The polynomial is at least $1-3s^2/2$. The remaining integrand can be
+bounded with $\varphi\le1$ and
+$\int_{T_*}^\infty t^3/(e^t-1)\dd t\le
+e^{-T_*}(T_*^3+3T_*^2+6T_*+6)/(1-e^{-T_*})$.
+This proves uniform bounds for all smaller radii, not just a mesh in
+$\epsilon$. The positive point penalty may be discarded for the lower
+bound; for a fixed-radius upper bound it is retained with
+$P_p\le2(1+\epsilon)e^{-\xi/\epsilon}/[\xi(1-e^{-\xi/\epsilon})]$.
+
+The companion outward verifier fixes $8.8857658763<\xi<8.8857658764$
+using rational Machin and square-root bounds; it integrates the weighted
+point integrand $\mu_p(s)(1-2/s-2/s^2)$ with exact exponential-weight panel
+mass over $[1/4,32]$. The omitted origin magnitude is bounded by
+$(5/2)e^{-4\xi}/[\xi(1-e^{-4\xi})]$ and the positive outer tail by
+$33e^{-32}/\xi$. On $[0,T_*]$ the transformed ratio $t/(e^t-1)$ and
+$\varphi(s)$ decrease, so endpoint enclosures with exact $t^2$ weights
+bound each panel. Directed exponent enclosures and rational summation at both 512 and 896 bit settings give
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Baryon radius & Certified normalized central curvature\\\midrule
+$0<R_b\le\lambda/3$ & $C_b>0.00159>1/650$\\
+$0<R_b\le3\lambda/4$ & $C_b>1.76\times10^{-5}>1/60000$\\
+$R_b=4\lambda/5$ & $C_b<-0.000315$\\\bottomrule
+\end{tabular}
+\end{center}
+The interval widths are set by the finite partition and fixed rational enclosure of $\xi$, not by the arithmetic precision alone. The larger positive-radius range covers $(9/4)^3>11.39$ times the
+uniform-ball volume range at fixed $\lambda$, while the lower bound
+on the original radius range is over 39 times the old $1/25000$.
+The fixed $4/5$ counterexample rules out a blanket positive-curvature
+extension; it does not prove an admissible isotropic equilibrium at that radius.
+The central filtered density is positive by integration by parts,
+$D_b=\int e^{-s}\mu_b(s)\dd s>0$.
+Radial symmetry and positive curvature give a strict local minimum
+in a locally increasing total potential. The Abel relation below
+requires density nonincreasing in potential for a nonnegative
+stationary isotropic $f(E)$, giving a contradiction. This excludes
+only the stated compact uniform spheres as stationary isotropic
+material halos. It does not exclude extended Plummer profiles,
+anisotropy, or an effective-field interpretation.
+
+
+\subsection{Nonlinear ordering is a physical test, not a commuting identity}
+Write $\mathcal R=(1-\lambda^2\Delta)^{-1}$ with the decaying
+Yukawa Green function, and $\mathcal N[\mathbf g]
+=-\nabla\cdot[(\nu(|\mathbf g|)-1)\mathbf g]/(4\pi G)$.
+The model fitted above is $\rho_{\rm post}=\mathcal R^2\mathcal N[\mathbf g_N]$.
+A distinct, unrefitted alternative is
+$\rho_{\rm split}=\mathcal R\mathcal N[\mathcal R\mathbf g_N]$.
+In both cases the physical Newtonian baryon force remains unchanged.
+The standard linear commuting control is equal, but the nonlinear
+map does not in general commute with $\mathcal R$.
+This difference gives a sharp, standalone observational discriminator.
+
+Use $s=r/\lambda$, $\xi=r_M/\lambda=2\pi\sqrt2$,
+$g=|\mathcal R\mathbf g_N|/(GM_b/\lambda^2)$,
+$h=g/(\exp(\xi\sqrt g)-1)$ and
+$P=4\pi\lambda^3\rho_{\rm split}/M_b$. The radial resolvent satisfies
+$(1-\Delta_s)P=s^{-2}(s^2h)'$, and integrating the regular flux gives
+\[
+ P'(s)=s^{-2}\int_0^s t^2P(t)\dd t-h(s).
+\]
+For a point baryon source $g=[1-(1+s)e^{-s}]/s^2\to1/2$.
+Consequently $P'(0^+)=-[2(\exp(2\pi)-1)]^{-1}<0$.
+The original two-post model instead has positive central curvature:
+for $P_{\rm post}=4\pi\lambda^3\rho_{\rm post}/M_b$,
+\[
+ 6P_{\rm post}''(0)=\int_0^\infty e^{-s}(1-2/s)
+ \mu_p'(s)\dd s,\qquad \mu_p(s)=[\exp(\xi/s)-1]^{-1}.
+\]
+Outward interval bounds at both 512 and 896 bits give
+$P_{\rm post}''(0)>0.00028679$. These are opposite central
+\emph{volume-density} behaviors, not opposite projected curvature claims.
+For a regular presmoothed core with $g=c_1s+O(s^3)$, $c_1>0$,
+$P(s)-P(0)=-2\sqrt{c_1}s^{3/2}/(3\xi)+O(s^2)$; the split model
+has a local peak. A central volume jet alone does not determine the
+sign of the projected profile.
+
+For the point cusp $P=P_0-c_2s+O(s^2)$, $c_2>0$, with the
+corresponding differentiable remainder, Abel projection gives
+$\Sigma_P(x)-\Sigma_P(0)=-c_2x^2\log(1/x)+O(x^2)$,
+where $\Sigma_P(x)=2\int_0^\infty P(\sqrt{x^2+z^2})\dd z$.
+For a finite smooth core, when the integral converges,
+$\Sigma_P''(0)=2\int_0^\infty P'(z)\dd z/z$; the full profile
+is needed.
+
+\textbf{A finite projected test.} For a uniform baryon ball of
+radius $b_s=R_b/\lambda=1/3$, the enclosed presmoothed mass fraction is
+\[
+ m(s)=\begin{cases}
+ (s/b_s)^3-3(1+b_s)e^{-b_s}(s\cosh s-\sinh s)/b_s^3,&s\le b_s,\\
+ 1-3(b_s\cosh b_s-\sinh b_s)(1+s)e^{-s}/b_s^3,&s\ge b_s.
+ \end{cases}
+\]
+Set $y=\xi^2m(s)/s^2$, $\tilde h=y/(\exp\sqrt y-1)=\xi^2 h$,
+and $J(x)=2\int_0^\infty\tilde h(\sqrt{x^2+z^2})/
+\sqrt{x^2+z^2}\,\dd z$. In projected units
+$S=4\pi G\Sigma_{\rm split}/a_0$,
+the source column is $P_{\rm src}=(x^2J)'/x$, with
+$P_{\rm src}(0)=4\int_0^\infty\tilde h(s)\dd s/s$.
+Projection commutes with the flat Helmholtz resolvent at the stated
+decaying boundary conditions. Integration by parts against the
+two-dimensional $K_0$ Green function gives
+\[
+ S(0)=\int_0^\infty x^2K_1(x)J(x)\dd x,\qquad
+ S''(0)=\tfrac12[S(0)-P_{\rm src}(0)].
+\]
+Here $K_1$ is the modified Bessel function. For $q=\sqrt y>0$, the exponential series and completion of a square give
+\[
+ e^q-1\ge q+q^2/2+q^3/6
+ =\tfrac54q^2+q\left[\tfrac16(q-9/4)^2+\tfrac5{32}\right].
+\]
+Thus $\tilde h<4/5$ for $q>0$, extended continuously by zero at the origin.
+Also $e^q-1\ge q$ gives $\tilde h\le q\le\xi/s$ for $0\le m(s)\le1$. Splitting the $z$ integral at 11 gives
+$J(x)\le(8/5)\log(1+22/x)+2\xi/11$. The normalized density
+$x^2K_1(x)/2$ has $\mathbb E(1/x)=\pi/4$ \cite{bessel};
+Jensen's inequality then gives
+\[
+ S(0)\le4\left[\tfrac45\log(1+11\pi/2)+\xi/11\right]<13.
+\]
+The former positive interval rectangles gave
+$P_{\rm src}(0)>15.4322$, $S(0)<12.52956$ and $S''(0)<-1.45132$.
+We can sharpen this by reversing the projected integral. In fact
+define $B(s)=e^{-s}\operatorname{Shi}(s)+\sinh(s)E_1(s)$, where
+$\operatorname{Shi}(s)=\int_0^s\sinh(t)\dd t/t$ and
+$E_1(s)=\int_s^\infty e^{-t}\dd t/t$.
+The radial decaying Yukawa Green function is
+$\sinh(\min(r,s))e^{-\max(r,s)}/(rs)$ in the normalized radial
+resolvent. Applying it to the radial source $s^{-2}(s^2\tilde h)'$
+and integrating the central Abel column gives
+$2\int_0^\infty (s^2\tilde h)' B(s)\dd s/s$.
+The endpoint term $s\tilde h(s)B(s)$ vanishes: $\tilde h=O(s^{1/2})$ at the origin and $O(1/s)$ at infinity, while $B=O(s(1+|\log s|))$ and $O(1/s)$ respectively. These same asymptotics make the radial Green interchange absolutely integrable. Integration by parts cancels the two $1/s$ contacts:
+\begin{align}
+ S(0)&=2\int_0^\infty\tilde h(s)\mathcal A(s)\dd s,\\
+ \mathcal A(s)&=B(s)-sB'(s)\nonumber\\
+ &=(1+s)e^{-s}\operatorname{Shi}(s)
+       +(\sinh s-s\cosh s)E_1(s).
+\end{align}
+Here $\mathcal A=\int_0^s x^2K_1(x)/\sqrt{s^2-x^2}\,\dd x\ge0$;
+the angular integral in $x=s\sin\theta$ is $\mathcal A/s^2$.
+This is an exact one-dimensional reduction, not a different filter.
+
+For certification, $B''=B-1/s$ gives
+$\mathcal A'=1-sB$ and $|\mathcal A''|\le s+4$ (using
+$e^{-s}\operatorname{Shi}(s)\le1$ (integrate $\sinh t/t\le e^t$) and
+$E_1(s)\le e^{-s}/s$). For the origin, $K_1(x)\le1/x$ implies
+$\mathcal A(s)\le s$. For large $s$, split the angular integral at
+$x=s/2$. The Bessel representation with $v=\cosh t-1$ gives
+$K_1(x)\le\sqrt{\pi/(2x)}e^{-x}(1+1/(2x))$;
+the moments $\int x^2K_1=2$, $\int x^4K_1=16$ then bound the first
+portion by $2/s+16/s^3$ and the second by
+$(\pi s^2/4)K_{1,\rm upper}(s/2)$.
+The supplement evaluates $\operatorname{Shi}$ and $E_1$ with explicit
+series tails, uses $t=\sqrt{s/b_s}$ at the origin, outward midpoint
+remainders $\sup|f''|(\Delta s)^3/24$ or range rectangles, and
+analytic infinite tails (including $\tilde h\le\xi/s$).
+Both precision settings independently yield
+\[
+ 21.27838<P_{\rm src}(0)<21.28538,\qquad
+ 7.58204<S(0)<7.65403,\qquad \boxed{S''(0)<-6.80}.
+\]
+The latter is over 4.68 times the strength of the old one-sided
+threshold, at exactly $b_s=1/3$ and the same fixed filter ratio.
+The prior simpler Jensen control remains a separate cross-check.
+This is the projected split phantom
+column, not shear, a total lensing prediction or a stable material
+halo. No certified opposite projected sign for the original two-post
+finite ball is claimed, and the split ordering has not been fitted
+to the SPARC or KiDS samples in this release.
+
+
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.98\linewidth]{core_ordering.pdf}
+\caption{Numerical illustration of the fixed uniform baryon ball $R_b=\lambda/3$ and $\alpha=(2\pi\sqrt2)^{-1}$. Left: dimensionless phantom volume density $4\pi\lambda^3\rho_{\rm ph}/M_b$; post-filtering has a shallow central minimum (inset), while the split ordering has a central peak. The numerical center values are approximately $0.004679$ and $0.008615$, respectively. Right: the split phantom column in the distinct projected units $4\pi G\Sigma_{\rm ph}/a_0$, for which the analytic interval test above certifies $S''(0)<-6.80$. The continuous curves are illustrative quadrature with convergence checks, not additional interval theorems or observed lensing. No opposite projected sign is inferred. The Newtonian baryon force is held fixed.}
+\label{fig:core-ordering}
+\end{figure}
+
+\FloatBarrier
+\section{Abel inversion in a confining potential}
+The untruncated model has $m\sim r^{-2}$ and $\ph\sim\log r$ at infinity. This follows from $M^{\rm eq}\sim r$, its derivative tending to one and the exponentially localized normalized kernel. Total mass diverges. Set $\ph(1)=0$ and use energy $E=\ph+v^2/2$ increasing toward escape, with no finite escape energy. A binding derivative denotes $-\partial_E$. For an isotropic distribution normalized to $m$, the Eddington/Abel inversion \cite{eddington} takes the form
+\begin{equation}
+ m(\ph)=4\pi\sqrt2\int_\ph^\infty f(E)\sqrt{E-\ph}\dd E,\qquad
+ f(E)=\frac{1}{\sqrt8\pi^2}\int_E^\infty\frac{m''(\ph)}{\sqrt{\ph-E}}\dd\ph .
+\end{equation}
+Primes in this section use potential unless noted. The boundary term vanishes for the stated outer falloff. The physical distribution is divided by $4\pi$ in these units.
+
+For a constant central anisotropy $\beta<1$ take $L^{-2\beta}f(Q)$, $Q=E+L^2/(2r_a^2)$ in this energy convention \cite{cud,ciotti}. Integrating velocities gives
+\begin{align}
+ h(\ph)&=r^{2\beta}(1+r^2/r_a^2)^{1-\beta}m(r)
+ =C_\beta\int_\ph^\infty f(Q)(Q-\ph)^{1/2-\beta}\dd Q,\\
+ C_\beta&=2^{3/2-\beta}\pi^{3/2}\Gamma(1-\beta)/\Gamma(3/2-\beta).
+\end{align}
+At $\beta=-1/2,-3/2$ this gives $h''/(2\pi^2)$ and $-h'''/(6\pi^2)$ respectively, provided the endpoint data vanish.
+
+\textbf{Outer obstruction.} For finite $r_a$ and $\beta\le1/2$ a nonnegative distribution of finite density at any fixed potential forces $h\to0$ by domination by that same integrable weighted tail. Instead $h\to r_a^{2\beta-2}>0$. This excludes the ordinary Osipkov--Merritt family and the indicated Cuddeford models for every $a$ here. Differentiation discards the offending constant. A finite outer taper changes the problem \cite{taper}.
+
+\textbf{Inner obstruction.} With $\ph\sim-1/r$, any finite energy interval with positive distribution mass forces $m\gtrsim r^{-\beta-1/2}$ by the same integral. Thus a bounded core requires $\beta\le-1/2$, consistent with An and Evans \cite{an}. At equality and constant anisotropy, $h=m/r$. The smooth point-generated core has $m=m_0+\kappa r^2+O(r^4)$ and $\ph=-1/r+\ph_0+O(r^2)$. Consequently $h''(\ph)=2\kappa r^3+O(r^4)$. Negative central curvature excludes even this marginal tangential case near the point mass. Neither obstruction assumes a finite escape potential.
+
+\section{Existence and stability diagnostics}
+Nonnegative sampled distribution values do not establish continuum phase-space positivity. For isotropy, a nonincreasing distribution in ordinary energy has
+\[
+-m'(\Phi)=2\pi\sqrt2\int_0^\infty f(\Phi+t)t^{-1/2}\dd t
+\]
+nonincreasing, so violation of convexity of $m(\Phi)$ invalidates a sufficient monotone-energy stability test \cite{aly}. Failure of a sufficient test is not proof of a growing mode. A finite action-angle response matrix \cite{resp} with a truncated potential basis and harmonics is also not a continuum stability theorem. A future numerical test must control the energy/action tail, spectral basis, and all frequencies, and must distinguish ordinary Poisson feedback of a material halo from perturbing the filter itself. A pressureless population at rest would require $\rho\nabla\Phi=0$; cold constituents with nonzero velocity dispersion need not be a pressureless static fluid.
+\section{A static field interpretation}
+In the equal-length second-gradient model \cite{lazar} write $p=\Phi_M$, $d=\Delta p$, $h=2\lambda^2d-\lambda^4\Delta d$. Use the spatial energy density
+$B=(|\nabla p|^2+2\lambda^2d^2+\lambda^4|\nabla d|^2)/2$.
+Variation of $\int[B/(4\pi G)+\src p]\dd^3 x$ at fixed source with compact variations recovers equation~(\ref{eq:field}). A translational stress representative is
+\[
+ 4\pi G T_{ij}=p_i(p_j-h_j)+h p_{ij}+\lambda^4 d_i d_j-\delta_{ij}B .
+\]
+Direct differentiation retains
+$p_i(d-\Delta h)+(h+\lambda^4\Delta d-2\lambda^2d)d_i$;
+the second parenthesis cancels identically, not by truncation. Thus
+$4\pi G\partial_jT_{ij}=p_i(d-\Delta h)$, balancing the source force
+$-\src p_i$ on shell. The representative depends on boundary improvements. In this interpretation the effective density is a field response and carries no particle distribution requirement. This bypasses the kinetic premise only. A covariant energy tensor, causal time evolution, matter backreaction and lensing law do not follow from this static functional.
+
+\section{Stationary currents and formation}
+For a translating density and a decaying longitudinal total current, continuity and Poisson imply $\mathbf j=(\nabla\nabla\Psi)\vx/(4\pi G)$. In the velocity direction $n$ the trace-free tide obeys
+\[
+ n^TH_{\rm STF}n=4\pi G\left(\frac{n\cdot\mathbf j}{|\vx|}-\frac{\delta\rho_T}{3}\right).
+\]
+Thus a current ceiling and an independent density bound suffice for this component. Taking only parallel wavevectors misses other modes.
+
+\textbf{Counterexample even with bounded current everywhere.} Let $\delta\rho=A\exp[-(x^2+y^2+z^2/L^2)/2]$ translate along $z$, in fixed length units. Its positive Fourier measure normalized by $A$ is the law of $(X,Y,Z/L)$ for independent standard normals. The multiplier for $\mathbf j$ is $|\vx|\mathbf k k_z/k^2$. Hence
+\[
+ \|\mathbf j\|_\infty\le A|\vx|L^{-1}
+ \mathbb E|Z|\,\mathbb E(X^2+Y^2)^{-1/2}=A|\vx|/L .
+\]
+At the center $H_{zz}/(4\pi G A)\le1/L$, while the normalized trace is one. Taking $A\propto L$ keeps the current bounded and the axial trace-free tide unbounded. Each member has finite mass but no uniform mass or contrast bound. This is a conservation counterexample, not a Solar source model. For the fixed-input Solar example the longitudinal Hessian cap (not the full trace-free tide) is $2.34922\times10^{-33}\,\mathrm{s}^{-2}$ for a subsonic current with $h=2.92\times10^{-28}$ kg m$^{-3}$, $c_s=c/\sqrt3$ and $\vx=(11.10,12.24,7.25)$ km s$^{-1}$ ($|\vx|\simeq18.044115$ km s$^{-1}$), using $4\pi G h c_s/|\vx|$. A source-current estimate without the full coupled response is not a prediction for Solar-System tides. Substitution of local density alone does not fix a kinetic susceptibility \cite{wake}.
+
+For external surface delivery and cold infall from rest, define constant donor density $h$ and throughput factor $0<f\le1$ (e.g. capture fraction or effective inward speed fraction), and put $A_s=M/(4\pi hf c_s)$, $B_s=\pi/\sqrt{8GM}$. Minimizing $\max(A_s/R^2,B_s R^{3/2})$ gives $R=(A_s/B_s)^{2/7}$. At $M=2.5\times10^{11}M_\odot$ and $f=.05$ the optimum is 305.34 kpc and 5.58814 Gyr. The illustrative 2.4 Mpc radius lies outside the spherical $\Lambda$CDM turnaround limit of 0.702 Mpc at that mass \cite{turn}.
+
+For comoving pressureless donor and recipient masses in a closed volume, $\dot M_R=-\Gamma M_R$ and $\dot M_M=\Gamma M_R$ give converted fraction $1-e^{-\int\Gamma\dd t}$. At fixed rate 90 percent in 100 Myr requires $0.023026\,\mathrm{Myr}^{-1}$, about 56 times the rate over 5.58814 Gyr. For a pressured component the balance instead reads $\dot\rho_R+3H(1+w_R)\rho_R=-\Gamma\rho_R$ in units $c=1$. At $w_R=-1$ the comoving stock changes through expansion work. The produced comoving mass is $\int A(t)^3\Gamma\rho_R\dd t$ per comoving volume. A rate history, available stock and subsequent collapse are needed. Volume conversion removes an area factor without predicting the final profile.
+
+\section{Galaxy and lensing diagnostics}
+The target integral uses the physical acceleration convention in
+Eq.~(\ref{eq:field}). Let $\mathbf r=\mathbf x-\mathbf y$, $s=|\mathbf r|$,
+$\mathbf n=\mathbf r/s$, and $\mathbf f=(\nu-1)\mathbf g_N$.
+For a decaying isolated flux or a constant background with decaying
+perturbation, the response can be written as
+\[
+ \mathbf g_M(\mathbf x)=
+ \int\frac{F_3 I-3F_4\mathbf n\mathbf n^T}{4\pi s^3}
+ [\mathbf f(\mathbf y)-\mathbf f_\infty]\dd^3y .
+\]
+Here $F_j$ has argument $s/\lambda$; the isolated case has
+$\mathbf f_\infty=0$. The exact contact identity is
+$F_3-F_4=e^{-s/\lambda}(s/\lambda)^3/6$: the tensor trace is precisely
+$K_\lambda$, and its origin limit is $I/(24\pi\lambda^3)$. For a filtered point mass,
+$\partial_i\partial_j\Phi_M=GM/s^3(F_3\delta_{ij}-3F_4n_i n_j)$;
+its trace-free part is $GM F_4/s^3(\delta_{ij}-3n_in_j)$ and
+the physical acceleration gradient is the negative Hessian.
+Using $F_3$ instead of $F_4$ for the trace-free tide would leave a
+spurious directional contribution at the origin. Such a legacy softening
+does not support a bound on the full Solar tide.
+A uniform flux has zero divergence. Integrating the tensor over
+concentric shells without subtracting the constant background would
+instead leave $\mathbf f_\infty/3$; the outer integration-by-parts
+boundary term cancels that quantity. This follows by angular averaging
+($\langle n_i n_j\rangle=\delta_{ij}/3$) and
+$\int_0^\infty(F_3-F_4)\dd s/s=1/3$. Thus a nondecaying source
+must carry the actual boundary term or be reduced to a matched
+decaying perturbation. The nonlinear map for an external field is
+still evaluated on the full specified field before subtraction;
+this is not a derivation of cosmological external-field dynamics.
+Integration by parts retains the disk jump in a thin limit.
+The fiducial continuation uses signed gas and stellar $V|V|/R$ profiles, spherical bulges and exponential disk heights $.15$ and $.196R_d^{.633}$ in kpc for gas and stars. The continuation is not equivalent to an independently resolved three-dimensional baryon map. Surface-brightness reconstruction and fixed versus profiled nuisance parameters are separate modelling choices. The following table is a retrospective reaggregation of saved fit outputs, not a new dynamical integration or survey refit.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Model & Fixed & Profiled & Profiled split & Prior cost\\\midrule
+NFW &6.210&3.488&3.315&1083\\
+3D lower &63.059&4.866&3.397&2136\\
+3D higher &54.727&4.774&3.297&2371\\
+Brightness lower &63.764&5.218&3.526&2307\\
+Brightness higher &55.548&5.177&3.455&2562\\\bottomrule
+\end{tabular}
+\caption{SPARC \cite{sparc}: first three score columns give data $\chi^2$ per included row; the final column is the total saved prior cost for the full profiled sample (153 of 175 systems and 3166 rows). The 31-system split has 582 rows. Accelerations are 1.0422453 and 1.3896604 in $10^{-10}$ m s$^{-2}$. NFW halo parameters \cite{nfw} are fitted throughout; the concentration prior uses Planck-era calibration \cite{dutton}. Profiling uses each galaxy's own data including in the split.}
+\end{table}
+
+At the profiled fits, the 31-system higher-acceleration case
+has a data-only $\chi^2$ difference of $-10.5601$ relative to NFW,
+which becomes $+3.9761$ after adding the saved penalties. The latter
+includes the NFW concentration penalty; neither subtraction is a
+fresh matched-prior refit or out-of-sample prediction. The full-153 comparison gives higher-filter minus NFW $+4070.375933$ in data $\chi^2$ and $+5357.973827$ after saved penalties. The direction
+of the data-only subset edge does not settle the model comparison. Across the full sample the NFW model uses two halo shape parameters per galaxy (306 in total); the isolated fixed-coefficient post-filter model has no per-galaxy halo shape parameters. Both still profile baryonic and observational nuisance parameters, so this is not a comparison of 306 total parameters against zero total parameters. The unfavorable full-sample result is retained and no penalized or predictive advantage is claimed.
+
+
+The five selected examples in Fig.~\ref{fig:galaxy-gallery} intentionally contrast two lower-residual cases, one length-identification stress test, and two losses. In IC~2574 and NGC~3893 the archived profiled filter data $\chi^2/N$ is $1.9216$ and $0.5979$, compared with $30.4922$ and $0.7855$ for NFW on exactly the same retained rows. They have no additional per-galaxy halo shape parameter in the fixed-coefficient law, but \emph{both} fits use profiled nuisance values. IC~2574 in particular has a poor fixed-nuisance filter cost, so the lower profiled residual cannot be described as a parameter-free prediction. The selection uses already-known fit results and is neither representative nor a prospective test. UGC~11455's separately archived fixed-nuisance length scans have two minima and switch winners between $0.8201$ and $0.0008330$ kpc at the two acceleration anchors; $R_{\min}=0.62$ kpc and the nominal catalog $\lambda_p=1.3665$ kpc. The local rival is $17.59$ or $17.69$ data-$\chi^2$ units above each winner, respectively. The inset plots those actual scans, not nonexistent alternate velocity predictions.
+
+The unfavorable examples are equally informative. In NGC~7814 the isolated filter overshoots, rather than suppresses, the first retained speed (approximately $314$ versus $265$ km s$^{-1}$); the first four retained rows account for $27.48$ of its $33.66$ excess data-$\chi^2$ over NFW. The alternative filter ordering in Sec.~3.2 motivates a direct test, not a claimed repair of this central excess. NGC~5055 provides a declining-outer-curve miss ($7.62$ versus $2.07$ per row); its observed peak-to-last decline is approximately $34$ km s$^{-1}$ and the final quarter of retained rows contributes $54.42$ excess data-$\chi^2$. A finite environmental taper (Secs.~4 and 10) is a testable alternative to the isolated profile, not an identified cause of this discrepancy. No image, fit or nuisance parameter is used to infer an external field here.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.80\textheight,keepaspectratio]{galaxies_good_vs_bad.pdf}
+\caption{Five selected SPARC \cite{sparc} cases: saved higher-acceleration profiled post-filter and NFW curves, matching catalog velocity/error rows and nominal disk/bulge ratios $0.5/0.7$. Data-only scores rounded; exact values and fixed-nuisance scores are supplied. Scale circles are nominal angular markers, not measured cores. Four images: Legacy Surveys / D. Lang (Perimeter Institute), CC BY 4.0. UGC~11455: Pan-STARRS1 DR1 / MAST (STScI), CDS hips2fits; CDS HiPS database under ODbL 1.0 and PS1 reuse terms apply. All images have author-added scale overlays. Inset: two separate fixed-nuisance scans, relative to their respective minima and displayed to $\Delta\chi^2=40$. The adverse full-153 comparison is unchanged.}
+\label{fig:galaxy-gallery}
+\end{figure}
+
+\textbf{Resolution selection.} At nominal catalog values take $M_b=0.5L_{3.6}+1.33M_{\rm HI}$ in solar units and $\lambda_p=GM_b/(2\pi\sqrt2 V_f^2)$. This defines a conditional comparison to fixed-baryon fits. The useful sampling diagnostic is $R_{\min}\le\lambda_p/2$; it is not beam deconvolution and does not independently resolve a fitted length. The 123-galaxy paired comparison below uses the same galaxies at both normalizations. It is a diagnostic, not a population classification.
+\begin{figure}[ht]
+\centering\includegraphics[width=.96\linewidth]{cores.pdf}
+\caption{Fixed-baryon fits at the two acceleration normalizations. The dashed line is the prescribed scale. Shaded bands are descriptive offsets from it, with cuts at $-1$ and $-2.2$ dex. All fitted lengths in bands B and C are below the first retained radius. Open squares indicate lower grid endpoints: 14 of 23 band-C fits in the lower panel and 17 of 32 in the higher panel. The inner cut uses the prescribed length and does not guarantee resolution of the fitted length.}
+\label{fig:core-bands}
+\end{figure}
+
+The expected length relation has slope one when $\log(2\pi\sqrt2\lambda_{\rm fit}V_f^2/G)$ is regressed on $\log M_b$, and offset zero in $\log(\lambda_{\rm fit}/\lambda_p)$. The fixed-baryon fits do not establish that calibration. Estimating the length and measuring $V_f$ on the same data, uncertain baryons, and selecting by mass and speed preclude treating the cost counts as significance levels. Independent H I beam, distance and gas-map information is needed \cite{little}.
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=.70\linewidth]{figure3_paired.pdf}
+\caption{Paired comparison of the same 123 galaxies in Fig.~\ref{fig:core-bands}. Each point compares its fitted-to-prescribed length ratio at the lower (horizontal) and higher (vertical) acceleration normalization. The diagonal indicates an unchanged ratio. The dotted lines show the descriptive band cuts; 95 galaxies stay in the same band, 28 change bands, and 10 move directly between A and C. The bands are not independently established galaxy populations.}
+\label{fig:paired-core-bands}
+\end{figure}
+
+Figure~\ref{fig:paired-core-bands} shows that changing only the acceleration normalization can move a fixed-baryon fit between bands. In UGC~11455, two distinct local minima occur in both saved scans; the winning length drops from about 820 pc to 0.83 pc, versus a first retained radius of 620 pc. At each setting the competing local minimum is about 18 $\chi^2$ units above the winner. Neither winning length is at the scan boundary. This is a switch between fit minima, not a measured sub-parsec core or evidence that either solution is exactly unsmoothed. A comparison with the exact zero-smoothing limit, jointly profiled stellar mass-to-light ratios and independent resolution checks would test that interpretation. For the specified coefficient, a reproducible systematic offset in independently resolved isolated asymptotic systems, beyond the independently budgeted mass, speed and length uncertainties, would falsify the fixed-coefficient prediction rather than merely move a fitted band.
+
+\textbf{External data.} Weak lensing requires an additional no-slip assumption; it does not follow from the static filter. For spherical mass, $M_{\rm cyl}=\int_0^{\pi/2}\cos\theta\,M(<R/\cos\theta)\dd\theta$ and
+\[
+ \Delta\Sigma=\frac{M_{\rm cyl}-RM_{\rm cyl}'/2}{\pi R^2}
+ =\frac{2}{R^2}\int_0^R r[\Sigma(r)-\Sigma(R)]\dd r.
+\]
+A constant sheet cancels exactly; for a regular center
+$\Sigma(R)=\Sigma_0+\kappa R^2/2+o(R^2)$ one has
+$\Delta\Sigma=-\kappa R^2/4+o(R^2)$. The expression at a continuous center is its limit; a projected point mass instead gives $M_b/(\pi R^2)$ for $R>0$.
+Under spherical no-slip assumptions and $g(r)=GM(<r)/r^2$ decaying at infinity with sufficient integrability, a change of variable gives
+$M_{\rm cyl}/R^2=G^{-1}\int_R^\infty g(s)/\sqrt{s^2-R^2}\,\dd s$.
+Differentiating in the angular variable then gives
+$\Delta\Sigma(R)=-(2\pi G)^{-1}\int_R^\infty s g'(s)/\sqrt{s^2-R^2}\,\dd s$.
+Inverting this Abel relation yields the spherical deprojection used by Mistele et al.~\cite{mistele}:
+\[
+ g(r)=4G\int_0^{\pi/2}\Delta\Sigma(r/\sin\theta)\dd\theta.
+\]
+Indeed after reversing the two absolutely convergent integrals the inner factor
+\[\int_r^s \frac{r\,\dd R}{R\sqrt{R^2-r^2}\sqrt{s^2-R^2}}=\frac{\pi}{2s}\]
+leaves $-\int_r^\infty g'(s)\dd s=g(r)$. The point-mass profile returns $GM/r^2$ and the singular isothermal sphere illustrates $g=4G\Delta\Sigma$ locally; using that shortcut for general profiles is unjustified. A finite observed radial interval requires a separately controlled tail. The saved KiDS comparisons below use ESD directly. Reaggregating saved predictions with the 60-point KiDS covariance \cite{kids} and the same four mean log baryon masses (10.14, 10.57, 10.78, 10.96 at $h_{70}=1$), the isolated lower and higher model scores are 232.94 and 164.68. With saved smoothed linear-correlation components the scores are 222.20 and 161.39; a softened power-law model with 0.1 Mpc core gives 142.19 and 127.15. The archived observed-table calibration reproduces all 60 ESD values and all 3600 covariance entries bit-for-bit in binary64, including diagonal errors. The separate covariance-specific factors are applied once; multiplying rounded profile factors in their place changes some entries by about $7.26\times10^{-6}$ relative. These are numerical sensitivity comparisons, not independent observational calibration measurements, recomputed forward models or matched redshift/isolation selections. A separate archived CLASH diagonal score at the chosen redshift-6 prescription is between 152.81084 and 152.81085 across 84 radial rows from 20 systems; these are not 84 independent clusters or age measurements. Cluster lensing requires independently checked radial covariance, baryon maps and formation history \cite{clash}; a universal cluster fit or formation epoch is not established.
+
+\subsection{Redshift scaling: a four-bin diagnostic}
+In spatially flat FLRW, the inverse apparent radius gives $c^2/R_A=cH$.
+This Hubble-rate prescription is distinct from an inverse future-event-horizon
+radius $c^2/R_e$, where
+$R_e(a)=a\int_a^\infty c\,da'/(a'^2H(a'))$ depends on the future expansion.
+We compare $H(z)/H_0$, $R_e(0)/R_e(z)$, and a constant, using a flat
+matter--$\Lambda$ background with $\Omega_m=0.307$ for this comparison.
+Hubble tracking of this sample was studied previously by \cite{alcock}.
+We use the same MUSE-DARK III galaxies \cite{ciocan}, taking the four
+posterior medians and standard deviations supplied by Ciocan and
+tabulated at the bin mean redshifts by \cite{logue}; these are not an
+independent sample.
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{paper1_horizon_comparison.pdf}
+\caption{Three redshift prescriptions compared with MUSE-DARK III bin summaries.
+Horizontal bars are bin extents, not redshift uncertainties; points are plotted at
+mean galaxy redshift with posterior standard deviations. Left: a common present-day
+normalization of $1.3896604\times10^{-10}\,\mathrm{m\,s^{-2}}$. Right: each curve has
+one independently fitted amplitude.}
+\label{fig:hubble-event-comparison}
+\end{figure}
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Diagnostic $\chi^2$ & $H(z)/H_0$ & $R_e(0)/R_e(z)$ & Constant\\
+\midrule
+Fixed normalization & 4.063 & 245.902 & 538.035\\
+Free amplitude & 3.926 & 9.761 & 30.141\\
+Shared 0.10 dex offset prior & 3.927 & 12.033 & 35.028\\
+Independent 0.10 dex additions, free amplitude & 0.152 & 0.349 & 1.091\\
+\bottomrule
+\end{tabular}
+\caption{Descriptive comparison in $\log_{10}a_0$, using
+$\sigma_{\log a}\simeq \sigma_a/(a_0\ln 10)$ and diagonal bin weights except
+for the shared-offset case. That case adds a Gaussian penalty to a common
+offset about the fixed normalization. The independent 0.10 dex additions
+are a sensitivity test, not estimated systematics. No galaxy-level refit,
+within-bin redshift integration or survey covariance model is implied.}
+\end{table}
+The two stored acceleration anchors are in the exact decimal ratio $3:4$. They are, to the quoted cosmological precision, $cH_0/(2\pi)$ and $2cH_0/(3\pi)$ at $H_0\simeq67.4031$ km s$^{-1}$ Mpc$^{-1}$. For comparison, Planck's base-$\Lambda$CDM inference is $67.4\pm0.5$ in those units \cite{planck}. At exactly $H_0=67.4$ the higher formula gives $1.3895972\times10^{-10}$ m s$^{-2}$, about $4.55\times10^{-5}$ below the stored anchor; the table retains the saved normalization and $\Omega_m=0.307$. Thus the Hubble-law shape with the higher fixed anchor has no amplitude fitted to these four binned data in that row. Its excess over the free-amplitude minimum is $\Delta\chi^2\simeq0.138$ in this diagonal diagnostic, not an independent significance or a parameter-free galaxy-level fit. The anchor was examined in the same research program; a prospectively fixed calibration and independent covariance-controlled sample are needed.
+
+With a free amplitude, the fit is a weighted projection eliminating the
+constant offset in $\log_{10}a_0$. Thus only the redshift shape contributes;
+the large fixed-normalization separation is not a shape-only result.
+The four-bin scores were independently recomputed numerically by ordinary composite quadrature and weighted sums. Hubble tracking scores lowest among these three prescriptions in this comparison. Other forms also fit the same bins \cite{logue}; these summaries
+do not uniquely select a law or establish a lensing prediction.
+
+Inverse-radius scaling is also distinct from the dynamical
+Kodama--Hayward surface-gravity acceleration \cite{jiang}:
+$a_K=cH|1+\dot H/(2H^2)|$. For flat matter, radiation and a cosmological
+constant, write $m=\Omega_m(1+z)^3$, $r=\Omega_r(1+z)^4$,
+$\ell=\Omega_\Lambda$ and $E^2=m+r+\ell$. Then
+$a_K/(cH_0)=(m+4\ell)/(4E)$: radiation drops out of the numerator,
+not out of the expansion rate. Neither geometric prescription alone
+derives an energy-transfer term or implies vanishing radiation flux.
+
+Writing $\alpha\equiv\lambda/r_M$ (denoted $a$ in Secs.~1 and~3, distinct from the FLRW scale factor), at fixed $\alpha$ in $\lambda=\alpha\sqrt{GM_b/a_0}$,
+$V_\infty^4=GM_b a_0$ gives $\lambda V_\infty^2=\alpha GM_b$, independent
+of the choice of redshift law. This cancellation does not fix $\alpha$. If an independent acceleration is supplied, define $X=\lambda/(\alpha GM_b/V_\infty^2)$, $Y=\lambda/(\alpha\sqrt{GM_b/a_0})$ and $Z=V_\infty^4/(GM_ba_0)$. Then $X=Y\sqrt Z$: these are algebraically linked residual tests, not three independent observations.
+The wider smoothing control $\alpha=1/6$ therefore changes the
+coefficient by a factor $\pi\sqrt2/3\simeq1.481$ relative to
+$\alpha=1/(2\pi\sqrt2)$. It is a distinct filter, not a recalibration
+that preserves the saved fits or a demonstration of stability.
+
+
+\subsection{Proposed observational falsifiers}
+These tests are proposed, not preregistered forecasts or completed
+measurements. Freeze observable, selection and covariance before fitting,
+and apply consistent nuisance treatment to competing models.
+\begin{enumerate}
+\item Resolve nearby rotation-curve cores; estimate
+$\lambda V_\infty^2/(GM_b)$ with independent masses, beam and inclination controls.
+\item In matched redshift lensing bins, compare Hubble-rate, future-horizon
+and constant prescriptions under identical no-slip and profile assumptions.
+\item Test projected compensation and possible turnover across matched
+environments, pricing two-halo, selection and projection effects.
+\item Compare radial rotation and vertical stellar dispersion against the same
+three-dimensional disk model, with independent gas heights and baryonic priors.
+\item Combine strong-lens imaging and two-dimensional kinematics to test the
+no-slip/core benchmark while profiling mass-sheet and anisotropy degeneracies.
+\item Relate independently dated BCG stellar formation histories to cluster
+accelerations, freezing the age methodology before unblinding.
+\item Compare the full trace-free Solar tide with ephemerides, not just
+one projected or axisymmetric component.
+\item In candidate collision trails, compare younger gas-born dwarfs with
+older progenitors under matched age and distance uncertainties.
+\end{enumerate}
+
+
+\section{Conclusions}
+The smoothing operator, its ordering relative to the nonlinear source, a stationary particle distribution and a formation mechanism are logically distinct. Near zeros we use the flux or positive kernel integral directly; no fixed numerical dead band is imposed. No derivative-square division or additional coupled time-evolution law is assumed in the static system. A static double resolvent excludes ordinary scalar spectral mixtures but does not uniquely specify a sequential realization or time law. An outer taper is essential before using the finite-anisotropy-radius models considered here. For extended sources, a nonnegative sampled isotropic distribution does not establish an admissible continuum distribution or a monotone-energy stability condition. Neither a wave mechanism nor a stable continuum particle halo is selected by these results. The most useful next tests are independently resolved baryon maps and a tapered equilibrium followed by controlled spectral convergence.
+
+\section{The horizon connection: diagnostics and a completion program}
+\subsection{Why the isolated model trails NFW}
+The full SPARC comparison and KiDS sensitivity scores locate important missing physics rather than validating a replacement halo. The saved rotation fits test the isolated post-filter prescription with a fixed coefficient. Three distinct, unrefitted possibilities are the split ordering of Sec.~3.2, use of actually resolved three-dimensional baryonic geometry, and an external-field response that changes the large-radius law. The split model restores a central volume-density peak for regular presmoothed cores; the projected split test is stronger than a central jet but is not an observed lensing profile.
+
+A numerical scale comparison makes the last possibility testable. If $g_{N,\rm ext}=0.01a_0$ is a \emph{Newtonian} external acceleration and $a_0=1.3896604\times10^{-10}$ m s$^{-2}$, the radius where $GM_b/r^2=g_{N,\rm ext}$ is
+\[
+ r_{\rm ext}=\sqrt{GM_b/g_{N,\rm ext}}
+ \simeq (0.0372,0.0610,0.0777,0.0956)\ {\rm Mpc}
+\]
+for the four stated KiDS mean log baryon masses. The corresponding inner prescribed lengths $\lambda=\alpha\sqrt{GM_b/a_0}$ are about $(0.42,0.69,0.87,1.08)$ kpc. These equality scales are close in order to the empirically explored $0.1$ Mpc softening, but the archived softened environmental template $(r^2+r_0^2)^{-0.9}$ uses a \emph{core} radius, not an outer taper; $r_0=0.1,0.3,1$ Mpc were compared retrospectively. Its four nonnegative amplitudes were fitted separately (one per bin at each tested radius); it is not a zero-parameter EFE fit. If $0.01a_0$ instead denotes the \emph{total} external acceleration, inversion of the deep-field relation gives a Newtonian external acceleration of order $10^{-4}a_0$ and radii roughly ten times larger. The total physical external acceleration is not in general the Newtonian field entering $\mathcal N$. Orientation, external mass and environment, nonlinear subtraction, projection, two-halo terms, and independent mass priors must be fixed or jointly inferred before any quantitative comparison. The mathematical taper requirement in Sec.~4 does not itself derive this radius.
+
+\subsection{The local horizon and the early-time limit}
+The Hubble scaling comparison connects the galactic diagnostic with a well-defined local cosmological scale: in spatially flat expanding FLRW, $R_A=c/H$. General curvature gives $R_A=c/\sqrt{H^2+Kc^2/A^2}$, so inverse-radius scaling and Hubble scaling are distinct for $K\ne0$. Friedmann dynamics can be related to apparent-horizon thermodynamics under specified gravitational and entropy assumptions \cite{caikim}. This motivates, rather than derives, the fixed acceleration ansatz $a_0=2cH/(3\pi)$. A nonzero sign-definite smooth change in positive $H(A')$, compactly supported at $A'>A$ and preserving convergence of the event-horizon integral, leaves all current local expansion derivatives and $R_A$ unchanged while changing $R_e$. A calibration depending instantaneously on local data cannot be identified with the future-event-horizon prescription without additional nonlocal dynamics or boundary information.
+
+The DESI DR2 BAO analysis \cite{desidr2} reports a preference for evolving dark energy when combined with other data, dependent on the supernova sample and adopted $w_0,w_a$ parametrization. BAO alone remain well described by flat $\Lambda$CDM. This is not a confirmed rejection of a constant vacuum, nor a measurement of our galactic coupling. A shared scale is a falsifiable research hypothesis, not an identification of two dark sectors.
+
+For fixed $M_b,\alpha$ and $a_0\propto H$, the static relations imply $\lambda\propto H^{-1/2}$, $V_\infty\propto H^{1/4}$ and $\lambda V_\infty^2=\alpha GM_b$. The first is a size trend to test with redshift-resolved kinematics and independent masses, for example with JWST and ELT; the product tests the same mass-scaled relation and is invariant even when the acceleration prescription changes. Do not apply it to evolving galaxy masses without explicitly retaining $M_b(z)$.
+
+At a fixed FLRW time, $A^3K_\lambda(A\mathbf x)=K_{\lambda/A}(\mathbf x)$. Thus, for an assumed instantaneous spatial filter and fixed comoving wavenumber $k_c$, the squared multiplier takes argument
+\[
+ x=(\lambda k_c/A)^2=\frac{(\lambda_0 k_c)^2}{A^2H/H_0}.
+\]
+In the flat matter--radiation--$\Lambda$ background, $A^2H/H_0=\sqrt{\Omega_r+\Omega_m A+\Omega_\Lambda A^4}$. For nonnegative densities $x$ is nonincreasing with expansion, strictly decreasing for nonzero $k_c$ if $\Omega_m$ or $\Omega_\Lambda$ is positive; in pure radiation domination $\lambda/A$ is constant, so the fixed-comoving-mode spatial multiplier does not generally approach unity by going backwards in time. Moreover $\lambda/R_A\propto\sqrt H$ for fixed mass; a galactic weak/quasistatic prescription cannot be extrapolated arbitrarily towards the Big Bang. Neither result is a CMB transfer function.
+
+\subsection{Conservation, null stress, and the missing dynamical port}
+An interacting vacuum with stress $T_{\mu\nu}^{\rm vac}=-Vg_{\mu\nu}$ requires a covariant transfer prescription \cite{wands}. A simple conditional obstruction illustrates why a shared horizon scale is not a full model. In units $c=1$, assume flat GR, separately conserved radiation $\rho_r\propto A^{-4}>0$ with nonzero radiation coefficient, pressureless recipient matter $\rho_c$, and $V=f\rho_{\rm tot}$ with constant $0<f<1$ (equivalently a constant fraction of $H^2$ in this background). Total conservation gives, with $D=\dd/\dd\log A$,
+\[
+ D\rho_{\rm tot}=-3(1-f)\rho_{\rm tot}-\rho_r,
+ \qquad
+ \rho_{\rm tot}=C A^{-3(1-f)}+\frac{\rho_r}{1+3f}.
+\]
+Consequently $\rho_c=(1-f)\rho_{\rm tot}-\rho_r\sim-4f\rho_r/(1+3f)$ as $A\to0$. For any finite integration constant $C$, this rules out a positive dust and positive constant-fraction vacuum completion with those exact assumptions all the way into radiation domination. A varying fraction, different exchange partner or equation of state is a different hypothesis requiring its own perturbation and conservation test.
+
+Independently, $T_{\mu\nu}^{\rm vac}k^\mu k^\nu=0$ for every null $k$, so a pure vacuum stress cannot supply negative null focusing directly. In regular static spherically symmetric GR throat geometry, with shape function $b(r_*)=r_*$ and $b'(r_*)<1$, the radial null stress is $(b'(r_*)-1)/(8\pi G r_*^2)<0$ in geometric units. The proposed spatial filter gives no such throat or wormhole dynamics; semiclassical restrictions on negative energy must also be respected \cite{fordroman}. This serves as a boundary check on speculative extensions, not a wormhole prediction.
+
+The static scalar-mixture and clock non-identifiability results of Sec.~2 require independent dynamical input. A future relativistic model must determine conservation, gravitational slip and propagation, and scalar perturbations coupled to photons, baryons and neutrinos, with a controlled primordial and late-time limit. It must confront CMB temperature, polarization and lensing as well as BAO and supernovae, not just an expansion history \cite{ma,planck}. Covariant field models including khronon-based MOND theories \cite{khronon} and superfluid dark matter \cite{superfluid} provide distinct mechanisms and independent tests. None is reduced to this spatial form here. The companion program will investigate a covariant two-time response, an external-field plus split-operator galaxy/lensing test, and independent nonperturbative continuum and ultraviolet derivations of the proposed macroscopic limit. No result from an unfinished quantum or continuum calculation enters the present certificates. The galactic prescription, the choice of coefficient and the optional Hubble law stand as separately falsifiable hypotheses.
+
+\subsection{Hypothesized mechanisms for baseline misses and open problems}
+These are prospective, separately falsifiable challenges, not established repairs or explanations for the saved residuals. No alternative fit is asserted; the full-sample penalties and scores remain unchanged. The companion \texttt{OPEN\_PROBLEMS.md} specifies the equations, input controls and rejection criteria for each test.
+
+\textbf{1. Central excess and filter ordering.} At $0.63$ kpc in NGC~7814 the fixed and profiled filter speeds are $290.72$ and $314.16$ km s$^{-1}$ versus $265\pm15$ observed; at $19.53$ kpc the fixed result is $191.77$ versus $214\pm4.87$. The joint inner/outer tension motivates testing a mass-to-light gradient constrained by stellar spectra and the distinct full axisymmetric ordering. With $\mathcal R=(1-\lambda^2\Delta)^{-1}$ and $\mathcal N[\mathbf g]=-\nabla\cdot\mathbf f(\mathbf g)/(4\pi G)$, compare $\rho_M=\mathcal R^2\mathcal N[\mathbf g_N]$ with $\rho_M=\mathcal R\mathcal N[\mathcal R\mathbf g_N]$ using the same unsmoothed baryon force, instrument response and independent nuisance priors. Failure to fit the central and outer velocities within jointly budgeted uncertainty rejects that particular repair on the tested systems; a spherical peak theorem does not predict the sign of a disk residual.
+
+\textbf{2. Outer taper and lensing.} NGC~5055 reaches $206$ km s$^{-1}$ in the retained rows and ends at $172\pm4.84$ at $54.59$ kpc, where the profiled filter returns $180.97$. Test whether the matched nonlinear source $-\nabla\cdot[\mathbf f(\mathbf g_{N,\rm ext}+\mathbf g_N)-\mathbf f(\mathbf g_{N,\rm ext})]/(4\pi G)$ with a separately measured external field and tilted-ring H\,I geometry accounts for that decline. The equality radius $r_{\rm ext}$ in Sec.~10.1 is not a measured taper. Compute the four-bin stacked KiDS ESD with its covariance and controlled outer tail; specify any no-slip assumption rather than deriving it from a static density. Failure with independently fixed environmental inputs and no per-bin amplitudes rejects this extension.
+
+\textbf{3. Resolve the scale and disentangle nuisances.} UGC~11455 has $R_{\min}=0.62$ kpc and nominal $\lambda_p=1.3665$ kpc: it passes the nominal half-length cut but cannot resolve its tiny $0.833$ pc fitted winner. Test the two wells and the exact no-smoothing model with independent beam/PSF-aware inner kinematics (target $R<\lambda_p/3$ where feasible), not a fitted length below the first point. In IC~2574 the fixed filter cost $119.65$ per row drops to $1.92$ on profiling. Independent distance, inclination, resolved gas kinematics and stellar priors must be checked jointly before assigning a cause. A reproducible offset in the fixed-$\alpha$ relation outside the independent error budget rejects the universal coefficient on that prospectively tested regime.
+
+\textbf{4. Tapered phase-space equilibrium and stability.} Provide a finite mass, nonnegative distribution $f(E,L)$ matching a declared tapered source. For its Hamiltonian $H_0$, the collisionless linearization is $\partial_t\delta f+\{\delta f,H_0\}+\{f_0,\delta\Phi\}=0$, with the stated field response. Control action-angle tails and continuum resonances rather than relying on a finite response matrix (cf. \cite{resp}). Failure of nonnegative phase-space realization or a certified growing eigenmode rejects that material equilibrium, not automatically every effective-force prescription.
+
+\textbf{5. Covariant dynamics and the radiation epoch.} Supply a covariant causal response with a dynamical rest frame, conservation and constraints, that reduces to the stated static spatial multiplier without assuming metric slip or a clock kernel. Independently address the negative $\rho_c$ early-radiation limit of the constant-fraction vacuum model in Sec.~10.3. An admissible replacement must preserve species positivity and stability and confront BBN, BAO, supernova and coupled CMB perturbations, not just expansion data. A failure of any of these prospectively imposed tests rejects that proposed completion; neither this paper nor the static Hubble-scale diagnostic supplies it.
+
+\section{Author contributions, acknowledgments and AI disclosure}
+Jason Abelli formulated the research questions, selected comparisons and directed the research and verification. Google Gemini and OpenAI ChatGPT assisted with derivations, software, literature tracing, numerical checks and editing. AI systems are tools, not authors; cross-tool or cold-computational verification is not independent human peer review. The author is responsible for reviewing and approving the manuscript, validating retained findings and confirming redistribution rights before deposit. The four Legacy Surveys optical cutouts are credited to Legacy Surveys / D. Lang (Perimeter Institute), distributed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}, with scale overlays by the author. We acknowledge the DECaLS, BASS and MzLS surveys, their NOIRLab and LBNL support, and the full survey credits at \url{https://www.legacysurvey.org/acknowledgment/}. UGC~11455 uses the Pan-STARRS1 DR1 data from the Mikulski Archive for Space Telescopes at STScI, with HiPS by T. Boch (CDS), CNRS/Universit\'e de Strasbourg (\href{https://doi.org/10.26093/cds/aladin/598a-0e}{product DOI}), obtained with CDS \href{https://alasky.cds.unistra.fr/hips-image-services/hips2fits}{hips2fits}. The CDS database is available under \href{https://opendatacommons.org/licenses/odbl/1-0/}{ODbL 1.0}; the PS1 data remain governed by their \href{https://registry.opendata.aws/mast-panstarrs/}{original reuse grant}, not an author CC BY relicense. We acknowledge the PS1 consortium and the \href{https://outerspace.stsci.edu/spaces/PANSTARRS/overview}{survey/MAST credits}. Positions were checked against SIMBAD (CDS, Strasbourg); exact cutout queries and hashes are recorded in the companion provenance file and \texttt{IMAGE\_CREDITS.md}.
+
+
+\appendix
+\section{Numerical and mathematical audit trail}
+The companion standalone standard-library Python checker reproduces a synthetic observational-relation fixture, exact rational constants used in the compact-source obstruction, and selected algebraic diagnostics. Supplemental verifiers reproduce the static scalar-response coefficient controls, 512/896-bit compact-ball uniform-radius bounds, filter-order central bounds (including the tighter radial collapse) and four-bin redshift numerical diagnostic. The sharp flux and conditional horizon identities have additional exact rational controls in the main standard-library checker. They do not rerun the rotation curve or lensing fits, certify every physical premise, or provide continuum stability. The saved fitted-score sums were independently reaggregated from matching stored rows; they are not new fits or predictions. The fit figures show derived archived results under the original public inputs and selection assumptions; the core-ordering figure is a numerical illustration of the stated uniform-ball model. Plotting sources, small attributed galaxy figure-value tables and image provenance accompany this revision. The standard-library companion \texttt{simulate\_profile.py} evaluates the spherical Plummer force, unfiltered response, post-filtered and split-filtered radial curves for a user-supplied mass, scale radius and redshift. It uses numerical quadrature with explicit refinement diagnostics and keeps the same unsmoothed Newtonian baryon force in every curve. Its default flat matter--$\Lambda$ Hubble background and $H_0=67.4$ are explicit assumptions. This optional simulation is not an interval theorem, galaxy refit or general nonspherical model. No raw private research data is redistributed in this bundle. Public observational sources include SPARC \cite{sparc}, KiDS-1000 \cite{kids}, and the four published MUSE-DARK III summaries \cite{ciocan,logue}. No new independent THINGS or LITTLE THINGS map analysis is claimed. A separate verified-number ledger specifies the numerical checks and their scope.
+
+\begin{thebibliography}{99}
+\small\setlength{\itemsep}{1pt}
+\bibitem{arici} F. Arici, D. Becker, C. Ripken, F. Saueressig and W. D. van Suijlekom, Reflection positivity in higher derivative scalar theories, \href{https://arxiv.org/abs/1712.04308}{arXiv:1712.04308}.
+\bibitem{bessel} NIST Digital Library of Mathematical Functions, modified Bessel function integrals, Eq. 10.43.19, \href{https://dlmf.nist.gov/10.43.E19}{DLMF 10.43.19}.
+\bibitem{mond} M. Milgrom, Quasi-linear formulation of MOND, MNRAS 403 (2010), \href{https://arxiv.org/abs/0911.5464}{arXiv:0911.5464}.
+\bibitem{cud} P. Cuddeford, An analytic inversion for anisotropic spherical galaxies, MNRAS 253 (1991), 414.
+\bibitem{ciotti} L. Ciotti and L. Morganti, Consistency criteria for generalized Cuddeford systems, MNRAS 401 (2010), \href{https://arxiv.org/abs/0909.2156}{arXiv:0909.2156}.
+\bibitem{taper} M. Baes, Self-consistent dynamical models with a finite extent V, \href{https://doi.org/10.1093/mnras/stag050}{MNRAS 546 (2026)}.
+\bibitem{an} J. An and N. Evans, A cusp slope--central anisotropy theorem, \href{https://arxiv.org/abs/astro-ph/0511686}{ApJ 642 (2006)}.
+\bibitem{aly} J. Perez and J.-J. Aly, Stability of spherical stellar systems I, \href{https://arxiv.org/abs/astro-ph/9511103}{MNRAS 280 (1996)}.
+\bibitem{resp} J.-B. Fouvry and S. Prunet, Linear response theory and damped modes of stellar clusters, \href{https://arxiv.org/abs/2105.01371}{arXiv:2105.01371}.
+\bibitem{lazar} M. Lazar, Gradient modification of Newtonian gravity, \href{https://doi.org/10.1103/PhysRevD.102.096002}{Phys. Rev. D 102 (2020)}.
+\bibitem{wake} I. Banik and P. Kroupa, Effect of the Solar dark matter wake on planets, MNRAS 487 (2019), 4565--4570, \href{https://doi.org/10.1093/mnras/stz1601}{doi:10.1093/mnras/stz1601}.
+\bibitem{turn} V. Pavlidou and T. Tomaras, Where the world stands still, \href{https://arxiv.org/abs/1310.1920}{arXiv:1310.1920}.
+\bibitem{sparc} F. Lelli, S. McGaugh and J. Schombert, SPARC, \href{https://arxiv.org/abs/1606.09251}{arXiv:1606.09251}.
+\bibitem{little} S.-H. Oh et al., High-resolution mass models of dwarf galaxies from LITTLE THINGS, \href{https://arxiv.org/abs/1502.01281}{arXiv:1502.01281}.
+\bibitem{mistele} T. Mistele, S. McGaugh, F. Lelli, J. Schombert and P. Li, Indefinitely Flat Circular Velocities and the Baryonic Tully--Fisher Relation from Weak Lensing, ApJL 969, L3 (2024), \href{https://doi.org/10.3847/2041-8213/ad54b0}{doi:10.3847/2041-8213/ad54b0}.
+\bibitem{kids} M. Brouwer et al., The weak lensing radial acceleration relation, \href{https://doi.org/10.1051/0004-6361/202040108}{A\&A 650, A113 (2021)}.
+\bibitem{clash} Y. Tian et al., The radial acceleration relation in CLASH galaxy clusters, \href{https://arxiv.org/abs/2001.08340}{arXiv:2001.08340}.
+\bibitem{ciocan} B. I. Ciocan et al., MUSE-DARK III, A\&A 709, L16 (2026), \href{https://doi.org/10.1051/0004-6361/202659230}{doi:10.1051/0004-6361/202659230}.
+\bibitem{alcock} G. T. Alcock, MNRAS 551, stag1485 (2026), \href{https://doi.org/10.1093/mnras/stag1485}{doi:10.1093/mnras/stag1485}.
+\bibitem{logue} R. T. Logue, MNRAS 554(1), stag2202, \href{https://doi.org/10.1093/mnras/stag2202}{doi:10.1093/mnras/stag2202}, Tables 2 and 3.
+\bibitem{jiang} K.-X. Jiang et al., Chin. Phys. Lett. 26, 070401 (2009), \href{https://arxiv.org/abs/0812.3006}{arXiv:0812.3006}.
+
+
+\bibitem{dutton} A. A. Dutton and A. V. Macci\`o, Cold dark matter haloes in the Planck era, MNRAS 441 (2014), 3359--3374, \href{https://doi.org/10.1093/mnras/stu742}{doi:10.1093/mnras/stu742}.
+\bibitem{eddington} A. S. Eddington, The distribution of stars in globular clusters, MNRAS 76 (1916), 572--585, \href{https://doi.org/10.1093/mnras/76.7.572}{doi:10.1093/mnras/76.7.572}.
+\bibitem{nfw} J. F. Navarro, C. S. Frenk and S. D. M. White, A universal density profile from hierarchical clustering, ApJ 490 (1997), 493--508, \href{https://doi.org/10.1086/304888}{doi:10.1086/304888}.
+\bibitem{desidr2} DESI Collaboration (M. Abdul Karim et al.), DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints (2025), \href{https://doi.org/10.1103/tr6y-kpc6}{Phys. Rev. D 112, 083515 (2025)}; \href{https://arxiv.org/abs/2503.14738}{arXiv:2503.14738}.
+\bibitem{khronon} L. Blanchet and C. Skordis, Khronon-Tensor theory reproducing MOND and the cosmological model (2025), \href{https://arxiv.org/abs/2507.00912}{arXiv:2507.00912}; underlying theory \href{https://doi.org/10.1088/1475-7516/2024/11/040}{JCAP 11 (2024) 040}.
+\bibitem{superfluid} L. Berezhiani, G. Cintia, V. De Luca and J. Khoury, Superfluid Dark Matter, Physics Reports 1172 (2026), 1--72, \href{https://doi.org/10.1016/j.physrep.2026.02.001}{doi:10.1016/j.physrep.2026.02.001}; \href{https://arxiv.org/abs/2505.23900v2}{arXiv:2505.23900v2}.
+\bibitem{planck} Planck Collaboration, Planck 2018 results VI: Cosmological parameters (2020), \href{https://arxiv.org/abs/1807.06209}{arXiv:1807.06209}.
+\bibitem{caikim} R.-G. Cai and S. P. Kim, First law of thermodynamics and Friedmann equations of Friedmann-Robertson-Walker universe, JHEP 02 (2005) 050, \href{https://arxiv.org/abs/hep-th/0501055}{arXiv:hep-th/0501055}.
+\bibitem{wands} D. Wands, J. De-Santiago and Y. Wang, Inhomogeneous vacuum energy, Class. Quantum Grav. 29 (2012) 145017, \href{https://arxiv.org/abs/1203.6776}{arXiv:1203.6776}.
+\bibitem{ma} C.-P. Ma and E. Bertschinger, Cosmological perturbation theory in the synchronous and conformal Newtonian gauges, ApJ 455 (1995) 7--25, \href{https://arxiv.org/abs/astro-ph/9506072}{arXiv:astro-ph/9506072}.
+\bibitem{fordroman} L. H. Ford and T. A. Roman, Quantum field theory constrains traversable wormhole geometries, Phys. Rev. D 53 (1996) 5496--5507, \href{https://arxiv.org/abs/gr-qc/9510071}{arXiv:gr-qc/9510071}.
+\end{thebibliography}
+\end{document}
