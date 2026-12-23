@@ -1,5 +1,10 @@
 # A Hubble-Scale Test of Dark Matter
-**Version 1.2.4 — preprint deposit candidate, 22 December 2026**
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549236.svg)](https://doi.org/10.5281/zenodo.25549236)
+
+**Version 1.2.4 — published preprint, 22 December 2026**
+
+[Permanent preprint and verifier archive](https://doi.org/10.5281/zenodo.25549236) · [Original frozen release commit](https://github.com/Jaybell31/hubble-scale-dark-matter/commit/f2843eff78d95efe9a8656588797bb3f876f884a). This repository's README and citation metadata link to the published DOI; the archival scientific files are unchanged.
 
 Version 1.2.0 tightens three analytical bounds, adds zero-safe background and calibration identities, and separates apparent-horizon scale hypotheses from a dynamical cosmology. The archived fit inputs, figures and scores are unchanged. Version 1.2.1 adds two visual illustrations and no revised mathematical bounds or fit scores. Version 1.2.2 expands the visual diagnostics and adds a standalone spherical radial simulator. Version 1.2.3 replaces the UGC11455 drawing with its authentic Pan-STARRS sky cutout and adds five explicit prospective open problems. Version 1.2.4 is a correspondence-metadata-only update; all scientific statements, figures, archived inputs, numerical scores and verifier code remain unchanged. Earlier versions remain immutable.
 
