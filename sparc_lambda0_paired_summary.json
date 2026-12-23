@@ -1,0 +1,2826 @@
+{
+  "all": {
+    "delta_data_zero_minus_post": {
+      "n": 153,
+      "rows": 3166,
+      "gains": 98,
+      "regressions": 55,
+      "ties": 0,
+      "net": 423.43601594576825,
+      "gross_gain": 1123.4644002203845,
+      "gross_regression": -700.0283842746162,
+      "median": 0.8129908762593985,
+      "q1": -0.7129487353788715,
+      "q3": 6.199545044146383,
+      "top5_gain": [
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 141.36564094390042
+        },
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 134.62120183464026
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 107.91106390773615
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 85.94911681454073
+        },
+        {
+          "galaxy": "NGC1003",
+          "N": 36,
+          "T": 6,
+          "SBeff_Lsun_pc2": 140.87,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 48.15814302003457
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -146.51365673771318
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -133.5948104123413
+        },
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -90.60165200934188
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -66.94194768778058
+        },
+        {
+          "galaxy": "UGC06787",
+          "N": 71,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1891.6,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -55.64402900231039
+        }
+      ],
+      "top5_sum": 518.0051665208521,
+      "top5_share_net": 1.2233375221138387,
+      "top5_share_gross": 0.4610783985849819
+    },
+    "delta_penalized_zero_minus_post": {
+      "n": 153,
+      "rows": 3166,
+      "gains": 93,
+      "regressions": 60,
+      "ties": 0,
+      "net": 295.7483949126348,
+      "gross_gain": 1082.5711822308026,
+      "gross_regression": -786.8227873181678,
+      "median": 0.8608950584633881,
+      "q1": -1.3852802438527192,
+      "q3": 5.10624565508806,
+      "top5_gain": [
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 138.83567086737526
+        },
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 120.5224149910357
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 110.96363570890702
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 87.92279878538557
+        },
+        {
+          "galaxy": "NGC1003",
+          "N": 36,
+          "T": 6,
+          "SBeff_Lsun_pc2": 140.87,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 48.18989466245256
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -147.00105277869488
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -134.28508896548192
+        },
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -101.34341818187897
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -68.94735813691875
+        },
+        {
+          "galaxy": "UGC06787",
+          "N": 71,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1891.6,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -51.94729271606775
+        }
+      ],
+      "top5_sum": 506.4344150151561,
+      "top5_share_net": 1.7123826324222613,
+      "top5_share_gross": 0.4678070350732697
+    },
+    "delta_data_per_row": {
+      "n": 153,
+      "rows": 3166,
+      "gains": 98,
+      "regressions": 55,
+      "ties": 0,
+      "net": 18.378901460130578,
+      "gross_gain": 41.38920985798196,
+      "gross_regression": -23.010308397851386,
+      "median": 0.07973215431188176,
+      "q1": -0.06670978788138607,
+      "q3": 0.2966514750154785,
+      "top5_gain": [
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_data_per_row": 4.206912557332508
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_data_per_row": 2.295980083143322
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_data_per_row": 1.9988166701055983
+        },
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_data_per_row": 1.9365156293684989
+        },
+        {
+          "galaxy": "F571-8",
+          "N": 13,
+          "T": 5,
+          "SBeff_Lsun_pc2": 825.71,
+          "bulge_template": 0,
+          "delta_data_per_row": 1.418399346901258
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_data_per_row": -3.484678923436226
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_data_per_row": -2.3907838459921638
+        },
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_data_per_row": -2.1546125990840173
+        },
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_data_per_row": -1.787178454656046
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_data_per_row": -1.6295295213756802
+        }
+      ],
+      "top5_sum": 11.856624286851185,
+      "top5_share_net": 0.6451214895825959,
+      "top5_share_gross": 0.2864665531797926
+    },
+    "delta_penalized_per_row": {
+      "n": 153,
+      "rows": 3166,
+      "gains": 93,
+      "regressions": 60,
+      "ties": 0,
+      "net": 12.091550242629976,
+      "gross_gain": 40.84050626666929,
+      "gross_regression": -28.74895602403931,
+      "median": 0.07890965475376,
+      "q1": -0.1238255075416772,
+      "q3": 0.2761521950476366,
+      "top5_gain": [
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 3.7663254684698657
+        },
+        {
+          "galaxy": "F571-8",
+          "N": 13,
+          "T": 5,
+          "SBeff_Lsun_pc2": 825.71,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 2.459212948733457
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 2.3609284193384474
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 2.04471625082292
+        },
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 1.9018585050325378
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -3.8978237762261143
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -2.462405647747098
+        },
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_penalized_per_row": -2.1617801879219836
+        },
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -2.062330424107529
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -1.706218010748083
+        }
+      ],
+      "top5_sum": 12.533041592397229,
+      "top5_share_net": 1.0365123859975152,
+      "top5_share_gross": 0.30687772356597065
+    }
+  },
+  "bulge_template": {
+    "delta_data_zero_minus_post": {
+      "n": 31,
+      "rows": 1132,
+      "gains": 19,
+      "regressions": 12,
+      "ties": 0,
+      "net": 86.0185233819597,
+      "gross_gain": 496.8860252284282,
+      "gross_regression": -410.8675018464685,
+      "median": 2.4242960196257926,
+      "q1": -4.468202099160353,
+      "q3": 12.073993482660477,
+      "top5_gain": [
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 134.62120183464026
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 107.91106390773615
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 85.94911681454073
+        },
+        {
+          "galaxy": "NGC5985",
+          "N": 33,
+          "T": 3,
+          "SBeff_Lsun_pc2": 288.95,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 42.72811637005077
+        },
+        {
+          "galaxy": "UGC05253",
+          "N": 73,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1488.78,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 24.123575922407213
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -146.51365673771318
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -133.5948104123413
+        },
+        {
+          "galaxy": "UGC06787",
+          "N": 71,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1891.6,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -55.64402900231039
+        },
+        {
+          "galaxy": "NGC5033",
+          "N": 22,
+          "T": 5,
+          "SBeff_Lsun_pc2": 2036.24,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -20.074125196768534
+        },
+        {
+          "galaxy": "UGC02487",
+          "N": 17,
+          "T": 0,
+          "SBeff_Lsun_pc2": 818.14,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -20.019481011739032
+        }
+      ],
+      "top5_sum": 395.3330748493751,
+      "top5_share_net": 4.59590631536331,
+      "top5_share_gross": 0.7956212386283812
+    },
+    "delta_penalized_zero_minus_post": {
+      "n": 31,
+      "rows": 1132,
+      "gains": 17,
+      "regressions": 14,
+      "ties": 0,
+      "net": 63.01478047023603,
+      "gross_gain": 481.630130882004,
+      "gross_regression": -418.61535041176796,
+      "median": 1.608451536113023,
+      "q1": -5.1067893307472225,
+      "q3": 13.943106134637972,
+      "top5_gain": [
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 120.5224149910357
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 110.96363570890702
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 87.92279878538557
+        },
+        {
+          "galaxy": "NGC5985",
+          "N": 33,
+          "T": 3,
+          "SBeff_Lsun_pc2": 288.95,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 43.0003282255571
+        },
+        {
+          "galaxy": "UGC05253",
+          "N": 73,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1488.78,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 24.208684314459276
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -147.00105277869488
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -134.28508896548192
+        },
+        {
+          "galaxy": "UGC06787",
+          "N": 71,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1891.6,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -51.94729271606775
+        },
+        {
+          "galaxy": "UGC02487",
+          "N": 17,
+          "T": 0,
+          "SBeff_Lsun_pc2": 818.14,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -25.384840039141466
+        },
+        {
+          "galaxy": "NGC5033",
+          "N": 22,
+          "T": 5,
+          "SBeff_Lsun_pc2": 2036.24,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -19.96366215971875
+        }
+      ],
+      "top5_sum": 386.61786202534466,
+      "top5_share_net": 6.135352041858768,
+      "top5_share_gross": 0.8027277307533389
+    },
+    "delta_data_per_row": {
+      "n": 31,
+      "rows": 1132,
+      "gains": 19,
+      "regressions": 12,
+      "ties": 0,
+      "net": 6.347752892404374,
+      "gross_gain": 13.807210595093078,
+      "gross_regression": -7.459457702688704,
+      "median": 0.07973215431188176,
+      "q1": -0.13444217892253368,
+      "q3": 0.3313854710803677,
+      "top5_gain": [
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_data_per_row": 4.206912557332508
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_data_per_row": 2.295980083143322
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_data_per_row": 1.9988166701055983
+        },
+        {
+          "galaxy": "NGC5985",
+          "N": 33,
+          "T": 3,
+          "SBeff_Lsun_pc2": 288.95,
+          "bulge_template": 1,
+          "delta_data_per_row": 1.2947914051530536
+        },
+        {
+          "galaxy": "NGC4217",
+          "N": 19,
+          "T": 3,
+          "SBeff_Lsun_pc2": 483.98,
+          "bulge_template": 1,
+          "delta_data_per_row": 1.0231258767065994
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_data_per_row": -2.1546125990840173
+        },
+        {
+          "galaxy": "UGC02487",
+          "N": 17,
+          "T": 0,
+          "SBeff_Lsun_pc2": 818.14,
+          "bulge_template": 1,
+          "delta_data_per_row": -1.177616530102296
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_data_per_row": -1.1616940035855765
+        },
+        {
+          "galaxy": "NGC5033",
+          "N": 22,
+          "T": 5,
+          "SBeff_Lsun_pc2": 2036.24,
+          "bulge_template": 1,
+          "delta_data_per_row": -0.9124602362167515
+        },
+        {
+          "galaxy": "UGC06787",
+          "N": 71,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1891.6,
+          "bulge_template": 1,
+          "delta_data_per_row": -0.7837187183423998
+        }
+      ],
+      "top5_sum": 10.819626592441082,
+      "top5_share_net": 1.7044813772425964,
+      "top5_share_gross": 0.7836214648805495
+    },
+    "delta_penalized_per_row": {
+      "n": 31,
+      "rows": 1132,
+      "gains": 17,
+      "regressions": 14,
+      "ties": 0,
+      "net": 4.996473651007702,
+      "gross_gain": 13.02618186038558,
+      "gross_regression": -8.029708209377878,
+      "median": 0.08935841867294572,
+      "q1": -0.1587031541891169,
+      "q3": 0.32905380697859,
+      "top5_gain": [
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 3.7663254684698657
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 2.3609284193384474
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 2.04471625082292
+        },
+        {
+          "galaxy": "NGC5985",
+          "N": 33,
+          "T": 3,
+          "SBeff_Lsun_pc2": 288.95,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 1.303040249259306
+        },
+        {
+          "galaxy": "NGC4217",
+          "N": 19,
+          "T": 3,
+          "SBeff_Lsun_pc2": 483.98,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 1.1184118664603877
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_penalized_per_row": -2.1617801879219836
+        },
+        {
+          "galaxy": "UGC02487",
+          "N": 17,
+          "T": 0,
+          "SBeff_Lsun_pc2": 818.14,
+          "bulge_template": 1,
+          "delta_penalized_per_row": -1.4932258846553803
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_penalized_per_row": -1.1676964257867992
+        },
+        {
+          "galaxy": "NGC5033",
+          "N": 22,
+          "T": 5,
+          "SBeff_Lsun_pc2": 2036.24,
+          "bulge_template": 1,
+          "delta_penalized_per_row": -0.907439189078125
+        },
+        {
+          "galaxy": "UGC06787",
+          "N": 71,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1891.6,
+          "bulge_template": 1,
+          "delta_penalized_per_row": -0.7316520100854612
+        }
+      ],
+      "top5_sum": 10.593422254350926,
+      "top5_share_net": 2.1201797496148944,
+      "top5_share_gross": 0.8132407767595344
+    }
+  },
+  "no_bulge_template": {
+    "delta_data_zero_minus_post": {
+      "n": 122,
+      "rows": 2034,
+      "gains": 79,
+      "regressions": 43,
+      "ties": 0,
+      "net": 337.4174925638086,
+      "gross_gain": 626.5783749919563,
+      "gross_regression": -289.1608824281477,
+      "median": 0.6799479621317639,
+      "q1": -0.4361519566595685,
+      "q3": 5.001069174085402,
+      "top5_gain": [
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 141.36564094390042
+        },
+        {
+          "galaxy": "NGC1003",
+          "N": 36,
+          "T": 6,
+          "SBeff_Lsun_pc2": 140.87,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 48.15814302003457
+        },
+        {
+          "galaxy": "NGC6503",
+          "N": 31,
+          "T": 6,
+          "SBeff_Lsun_pc2": 774.16,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 25.107450137690392
+        },
+        {
+          "galaxy": "NGC6015",
+          "N": 44,
+          "T": 6,
+          "SBeff_Lsun_pc2": 331.76,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 24.91048114559203
+        },
+        {
+          "galaxy": "NGC3198",
+          "N": 43,
+          "T": 5,
+          "SBeff_Lsun_pc2": 178.99,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 22.823626702805484
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -90.60165200934188
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -66.94194768778058
+        },
+        {
+          "galaxy": "NGC5585",
+          "N": 24,
+          "T": 7,
+          "SBeff_Lsun_pc2": 90.54,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -18.15469278865089
+        },
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -14.297427637248369
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -13.036236171005442
+        }
+      ],
+      "top5_sum": 262.36534195002287,
+      "top5_share_net": 0.7775688804883383,
+      "top5_share_gross": 0.4187270937229377
+    },
+    "delta_penalized_zero_minus_post": {
+      "n": 122,
+      "rows": 2034,
+      "gains": 76,
+      "regressions": 46,
+      "ties": 0,
+      "net": 232.73361444239876,
+      "gross_gain": 600.9410513487985,
+      "gross_regression": -368.2074369063998,
+      "median": 0.7480264056356298,
+      "q1": -1.081683352332231,
+      "q3": 4.4981588574018625,
+      "top5_gain": [
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 138.83567086737526
+        },
+        {
+          "galaxy": "NGC1003",
+          "N": 36,
+          "T": 6,
+          "SBeff_Lsun_pc2": 140.87,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 48.18989466245256
+        },
+        {
+          "galaxy": "F571-8",
+          "N": 13,
+          "T": 5,
+          "SBeff_Lsun_pc2": 825.71,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 31.969768333534944
+        },
+        {
+          "galaxy": "NGC5371",
+          "N": 19,
+          "T": 4,
+          "SBeff_Lsun_pc2": 560.83,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 31.931478530668983
+        },
+        {
+          "galaxy": "IC2574",
+          "N": 34,
+          "T": 9,
+          "SBeff_Lsun_pc2": 15.88,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 24.179621616415645
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -101.34341818187897
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -68.94735813691875
+        },
+        {
+          "galaxy": "NGC5585",
+          "N": 24,
+          "T": 7,
+          "SBeff_Lsun_pc2": 90.54,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -16.791577006232984
+        },
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -16.49864339286023
+        },
+        {
+          "galaxy": "NGC0024",
+          "N": 29,
+          "T": 5,
+          "SBeff_Lsun_pc2": 151.65,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -15.978044690727799
+        }
+      ],
+      "top5_sum": 275.1064340104474,
+      "top5_share_net": 1.1820657478704515,
+      "top5_share_gross": 0.45779271260130633
+    },
+    "delta_data_per_row": {
+      "n": 122,
+      "rows": 2034,
+      "gains": 79,
+      "regressions": 43,
+      "ties": 0,
+      "net": 12.031148567726204,
+      "gross_gain": 27.581999262888885,
+      "gross_regression": -15.550850695162682,
+      "median": 0.08149952780292127,
+      "q1": -0.03861785268628023,
+      "q3": 0.28438628578927627,
+      "top5_gain": [
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_data_per_row": 1.9365156293684989
+        },
+        {
+          "galaxy": "F571-8",
+          "N": 13,
+          "T": 5,
+          "SBeff_Lsun_pc2": 825.71,
+          "bulge_template": 0,
+          "delta_data_per_row": 1.418399346901258
+        },
+        {
+          "galaxy": "NGC1003",
+          "N": 36,
+          "T": 6,
+          "SBeff_Lsun_pc2": 140.87,
+          "bulge_template": 0,
+          "delta_data_per_row": 1.3377261950009602
+        },
+        {
+          "galaxy": "DDO168",
+          "N": 10,
+          "T": 10,
+          "SBeff_Lsun_pc2": 18.23,
+          "bulge_template": 0,
+          "delta_data_per_row": 1.057199821366264
+        },
+        {
+          "galaxy": "UGC00891",
+          "N": 5,
+          "T": 9,
+          "SBeff_Lsun_pc2": 19.09,
+          "bulge_template": 0,
+          "delta_data_per_row": 0.9793411974277945
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_data_per_row": -3.484678923436226
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_data_per_row": -2.3907838459921638
+        },
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_data_per_row": -1.787178454656046
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_data_per_row": -1.6295295213756802
+        },
+        {
+          "galaxy": "UGC00731",
+          "N": 12,
+          "T": 10,
+          "SBeff_Lsun_pc2": 25.63,
+          "bulge_template": 0,
+          "delta_data_per_row": -0.7802840687457943
+        }
+      ],
+      "top5_sum": 6.729182190064775,
+      "top5_share_net": 0.5593133649862775,
+      "top5_share_gross": 0.24397006634391352
+    },
+    "delta_penalized_per_row": {
+      "n": 122,
+      "rows": 2034,
+      "gains": 76,
+      "regressions": 46,
+      "ties": 0,
+      "net": 7.095076591622274,
+      "gross_gain": 27.814324406283703,
+      "gross_regression": -20.71924781466143,
+      "median": 0.07532545481285449,
+      "q1": -0.09251270878584317,
+      "q3": 0.26327564860686326,
+      "top5_gain": [
+        {
+          "galaxy": "F571-8",
+          "N": 13,
+          "T": 5,
+          "SBeff_Lsun_pc2": 825.71,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 2.459212948733457
+        },
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 1.9018585050325378
+        },
+        {
+          "galaxy": "NGC5371",
+          "N": 19,
+          "T": 4,
+          "SBeff_Lsun_pc2": 560.83,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 1.6806041331931043
+        },
+        {
+          "galaxy": "NGC1003",
+          "N": 36,
+          "T": 6,
+          "SBeff_Lsun_pc2": 140.87,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 1.3386081850681266
+        },
+        {
+          "galaxy": "DDO168",
+          "N": 10,
+          "T": 10,
+          "SBeff_Lsun_pc2": 18.23,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 1.1122202414658773
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -3.8978237762261143
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -2.462405647747098
+        },
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -2.062330424107529
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -1.706218010748083
+        },
+        {
+          "galaxy": "UGC00191",
+          "N": 9,
+          "T": 9,
+          "SBeff_Lsun_pc2": 50.21,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -1.6432483250594554
+        }
+      ],
+      "top5_sum": 8.492504013493104,
+      "top5_share_net": 1.196957341309167,
+      "top5_share_gross": 0.30532843039590457
+    }
+  },
+  "LSB_bulgeless_SBeff_lt100": {
+    "delta_data_zero_minus_post": {
+      "n": 77,
+      "rows": 1016,
+      "gains": 49,
+      "regressions": 28,
+      "ties": 0,
+      "net": 3.875348819140773,
+      "gross_gain": 190.4063179679529,
+      "gross_regression": -186.53096914881212,
+      "median": 0.39441760230593936,
+      "q1": -0.38517883740995407,
+      "q3": 2.735824158644909,
+      "top5_gain": [
+        {
+          "galaxy": "IC2574",
+          "N": 34,
+          "T": 9,
+          "SBeff_Lsun_pc2": 15.88,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 21.339601846911222
+        },
+        {
+          "galaxy": "UGC00128",
+          "N": 22,
+          "T": 8,
+          "SBeff_Lsun_pc2": 20.36,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 19.750271708230486
+        },
+        {
+          "galaxy": "UGC04278",
+          "N": 25,
+          "T": 7,
+          "SBeff_Lsun_pc2": 34.11,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 17.280128278493272
+        },
+        {
+          "galaxy": "D631-7",
+          "N": 16,
+          "T": 10,
+          "SBeff_Lsun_pc2": 20.93,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 11.363093686381006
+        },
+        {
+          "galaxy": "DDO168",
+          "N": 10,
+          "T": 10,
+          "SBeff_Lsun_pc2": 18.23,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 10.571998213662638
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -90.60165200934188
+        },
+        {
+          "galaxy": "NGC5585",
+          "N": 24,
+          "T": 7,
+          "SBeff_Lsun_pc2": 90.54,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -18.15469278865089
+        },
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -14.297427637248369
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -13.036236171005442
+        },
+        {
+          "galaxy": "UGC08286",
+          "N": 17,
+          "T": 6,
+          "SBeff_Lsun_pc2": 39.52,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -10.251305041568003
+        }
+      ],
+      "top5_sum": 80.30509373367863,
+      "top5_share_net": 20.722029804657318,
+      "top5_share_gross": 0.4217564553041496
+    },
+    "delta_penalized_zero_minus_post": {
+      "n": 77,
+      "rows": 1016,
+      "gains": 50,
+      "regressions": 27,
+      "ties": 0,
+      "net": -20.434162528477817,
+      "gross_gain": 191.32651100080142,
+      "gross_regression": -211.76067352927922,
+      "median": 0.6077584810388892,
+      "q1": -0.38165770459760306,
+      "q3": 3.0632210694702167,
+      "top5_gain": [
+        {
+          "galaxy": "IC2574",
+          "N": 34,
+          "T": 9,
+          "SBeff_Lsun_pc2": 15.88,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 24.179621616415645
+        },
+        {
+          "galaxy": "UGC04278",
+          "N": 25,
+          "T": 7,
+          "SBeff_Lsun_pc2": 34.11,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 19.190512259255478
+        },
+        {
+          "galaxy": "D631-7",
+          "N": 16,
+          "T": 10,
+          "SBeff_Lsun_pc2": 20.93,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 13.427720286192269
+        },
+        {
+          "galaxy": "DDO168",
+          "N": 10,
+          "T": 10,
+          "SBeff_Lsun_pc2": 18.23,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 11.122202414658773
+        },
+        {
+          "galaxy": "UGC05986",
+          "N": 15,
+          "T": 9,
+          "SBeff_Lsun_pc2": 76.71,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 9.630412253934244
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -101.34341818187897
+        },
+        {
+          "galaxy": "NGC5585",
+          "N": 24,
+          "T": 7,
+          "SBeff_Lsun_pc2": 90.54,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -16.791577006232984
+        },
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -16.49864339286023
+        },
+        {
+          "galaxy": "UGC00191",
+          "N": 9,
+          "T": 9,
+          "SBeff_Lsun_pc2": 50.21,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -14.789234925535098
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -13.649744085984665
+        }
+      ],
+      "top5_sum": 77.55046883045641,
+      "top5_share_net": -3.795138103770055,
+      "top5_share_gross": 0.40533049196789867
+    },
+    "delta_data_per_row": {
+      "n": 77,
+      "rows": 1016,
+      "gains": 49,
+      "regressions": 28,
+      "ties": 0,
+      "net": 1.1547924230686628,
+      "gross_gain": 12.643945666404427,
+      "gross_regression": -11.489153243335764,
+      "median": 0.0657362670509899,
+      "q1": -0.03922073916555784,
+      "q3": 0.2202299792111803,
+      "top5_gain": [
+        {
+          "galaxy": "DDO168",
+          "N": 10,
+          "T": 10,
+          "SBeff_Lsun_pc2": 18.23,
+          "bulge_template": 0,
+          "delta_data_per_row": 1.057199821366264
+        },
+        {
+          "galaxy": "UGC00891",
+          "N": 5,
+          "T": 9,
+          "SBeff_Lsun_pc2": 19.09,
+          "bulge_template": 0,
+          "delta_data_per_row": 0.9793411974277945
+        },
+        {
+          "galaxy": "UGC00128",
+          "N": 22,
+          "T": 8,
+          "SBeff_Lsun_pc2": 20.36,
+          "bulge_template": 0,
+          "delta_data_per_row": 0.8977396231013857
+        },
+        {
+          "galaxy": "D631-7",
+          "N": 16,
+          "T": 10,
+          "SBeff_Lsun_pc2": 20.93,
+          "bulge_template": 0,
+          "delta_data_per_row": 0.7101933553988129
+        },
+        {
+          "galaxy": "DDO154",
+          "N": 12,
+          "T": 10,
+          "SBeff_Lsun_pc2": 19.99,
+          "bulge_template": 0,
+          "delta_data_per_row": 0.6924184270276612
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_data_per_row": -3.484678923436226
+        },
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_data_per_row": -1.787178454656046
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_data_per_row": -1.6295295213756802
+        },
+        {
+          "galaxy": "UGC00731",
+          "N": 12,
+          "T": 10,
+          "SBeff_Lsun_pc2": 25.63,
+          "bulge_template": 0,
+          "delta_data_per_row": -0.7802840687457943
+        },
+        {
+          "galaxy": "NGC5585",
+          "N": 24,
+          "T": 7,
+          "SBeff_Lsun_pc2": 90.54,
+          "bulge_template": 0,
+          "delta_data_per_row": -0.7564455328604538
+        }
+      ],
+      "top5_sum": 4.336892424321918,
+      "top5_share_net": 3.755560166213569,
+      "top5_share_gross": 0.3430015074997712
+    },
+    "delta_penalized_per_row": {
+      "n": 77,
+      "rows": 1016,
+      "gains": 50,
+      "regressions": 27,
+      "ties": 0,
+      "net": -0.5760852474368132,
+      "gross_gain": 13.16100222359411,
+      "gross_regression": -13.737087471030923,
+      "median": 0.04001122913247146,
+      "q1": -0.07113224249149788,
+      "q3": 0.22776668732033342,
+      "top5_gain": [
+        {
+          "galaxy": "DDO168",
+          "N": 10,
+          "T": 10,
+          "SBeff_Lsun_pc2": 18.23,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 1.1122202414658773
+        },
+        {
+          "galaxy": "UGC00891",
+          "N": 5,
+          "T": 9,
+          "SBeff_Lsun_pc2": 19.09,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 1.021249131017612
+        },
+        {
+          "galaxy": "D631-7",
+          "N": 16,
+          "T": 10,
+          "SBeff_Lsun_pc2": 20.93,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 0.8392325178870168
+        },
+        {
+          "galaxy": "UGC04278",
+          "N": 25,
+          "T": 7,
+          "SBeff_Lsun_pc2": 34.11,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 0.7676204903702191
+        },
+        {
+          "galaxy": "IC2574",
+          "N": 34,
+          "T": 9,
+          "SBeff_Lsun_pc2": 15.88,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 0.7111653416592837
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -3.8978237762261143
+        },
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -2.062330424107529
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -1.706218010748083
+        },
+        {
+          "galaxy": "UGC00191",
+          "N": 9,
+          "T": 9,
+          "SBeff_Lsun_pc2": 50.21,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -1.6432483250594554
+        },
+        {
+          "galaxy": "UGC00731",
+          "N": 12,
+          "T": 10,
+          "SBeff_Lsun_pc2": 25.63,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -0.7646572610779193
+        }
+      ],
+      "top5_sum": 4.4514877224000085,
+      "top5_share_net": -7.727133687602825,
+      "top5_share_gross": 0.3382331867112443
+    }
+  },
+  "remaining": {
+    "delta_data_zero_minus_post": {
+      "n": 76,
+      "rows": 2150,
+      "gains": 49,
+      "regressions": 27,
+      "ties": 0,
+      "net": 419.5606671266275,
+      "gross_gain": 933.0580822524316,
+      "gross_regression": -513.4974151258041,
+      "median": 2.845338626413123,
+      "q1": -1.0442122464869321,
+      "q3": 10.607825395624275,
+      "top5_gain": [
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 141.36564094390042
+        },
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 134.62120183464026
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 107.91106390773615
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 85.94911681454073
+        },
+        {
+          "galaxy": "NGC1003",
+          "N": 36,
+          "T": 6,
+          "SBeff_Lsun_pc2": 140.87,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 48.15814302003457
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -146.51365673771318
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -133.5948104123413
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -66.94194768778058
+        },
+        {
+          "galaxy": "UGC06787",
+          "N": 71,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1891.6,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -55.64402900231039
+        },
+        {
+          "galaxy": "NGC5033",
+          "N": 22,
+          "T": 5,
+          "SBeff_Lsun_pc2": 2036.24,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -20.074125196768534
+        }
+      ],
+      "top5_sum": 518.0051665208521,
+      "top5_share_net": 1.2346371028257352,
+      "top5_share_gross": 0.5551692615644798
+    },
+    "delta_penalized_zero_minus_post": {
+      "n": 76,
+      "rows": 2150,
+      "gains": 43,
+      "regressions": 33,
+      "ties": 0,
+      "net": 316.18255744111264,
+      "gross_gain": 891.2446712300011,
+      "gross_regression": -575.0621137888885,
+      "median": 1.765834225420189,
+      "q1": -3.852294819561701,
+      "q3": 9.90753337729224,
+      "top5_gain": [
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 138.83567086737526
+        },
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 120.5224149910357
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 110.96363570890702
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 87.92279878538557
+        },
+        {
+          "galaxy": "NGC1003",
+          "N": 36,
+          "T": 6,
+          "SBeff_Lsun_pc2": 140.87,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 48.18989466245256
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -147.00105277869488
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -134.28508896548192
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -68.94735813691875
+        },
+        {
+          "galaxy": "UGC06787",
+          "N": 71,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1891.6,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -51.94729271606775
+        },
+        {
+          "galaxy": "UGC02487",
+          "N": 17,
+          "T": 0,
+          "SBeff_Lsun_pc2": 818.14,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -25.384840039141466
+        }
+      ],
+      "top5_sum": 506.4344150151561,
+      "top5_share_net": 1.601715221464982,
+      "top5_share_gross": 0.5682327551156398
+    },
+    "delta_data_per_row": {
+      "n": 76,
+      "rows": 2150,
+      "gains": 49,
+      "regressions": 27,
+      "ties": 0,
+      "net": 17.224109037061915,
+      "gross_gain": 28.745264191577537,
+      "gross_regression": -11.52115515451562,
+      "median": 0.12990979836807376,
+      "q1": -0.06941337514651336,
+      "q3": 0.47977401625569205,
+      "top5_gain": [
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_data_per_row": 4.206912557332508
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_data_per_row": 2.295980083143322
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_data_per_row": 1.9988166701055983
+        },
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_data_per_row": 1.9365156293684989
+        },
+        {
+          "galaxy": "F571-8",
+          "N": 13,
+          "T": 5,
+          "SBeff_Lsun_pc2": 825.71,
+          "bulge_template": 0,
+          "delta_data_per_row": 1.418399346901258
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_data_per_row": -2.3907838459921638
+        },
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_data_per_row": -2.1546125990840173
+        },
+        {
+          "galaxy": "UGC02487",
+          "N": 17,
+          "T": 0,
+          "SBeff_Lsun_pc2": 818.14,
+          "bulge_template": 1,
+          "delta_data_per_row": -1.177616530102296
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_data_per_row": -1.1616940035855765
+        },
+        {
+          "galaxy": "NGC5033",
+          "N": 22,
+          "T": 5,
+          "SBeff_Lsun_pc2": 2036.24,
+          "bulge_template": 1,
+          "delta_data_per_row": -0.9124602362167515
+        }
+      ],
+      "top5_sum": 11.856624286851185,
+      "top5_share_net": 0.6883737359847604,
+      "top5_share_gross": 0.41247226700825446
+    },
+    "delta_penalized_per_row": {
+      "n": 76,
+      "rows": 2150,
+      "gains": 43,
+      "regressions": 33,
+      "ties": 0,
+      "net": 12.66763549006679,
+      "gross_gain": 27.679504043075173,
+      "gross_regression": -15.011868553008384,
+      "median": 0.09168378837628519,
+      "q1": -0.14281277273843604,
+      "q3": 0.38707089444553233,
+      "top5_gain": [
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 3.7663254684698657
+        },
+        {
+          "galaxy": "F571-8",
+          "N": 13,
+          "T": 5,
+          "SBeff_Lsun_pc2": 825.71,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 2.459212948733457
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 2.3609284193384474
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 2.04471625082292
+        },
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 1.9018585050325378
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -2.462405647747098
+        },
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_penalized_per_row": -2.1617801879219836
+        },
+        {
+          "galaxy": "UGC02487",
+          "N": 17,
+          "T": 0,
+          "SBeff_Lsun_pc2": 818.14,
+          "bulge_template": 1,
+          "delta_penalized_per_row": -1.4932258846553803
+        },
+        {
+          "galaxy": "NGC3992",
+          "N": 9,
+          "T": 4,
+          "SBeff_Lsun_pc2": 360.44,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -1.283585888635668
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_penalized_per_row": -1.1676964257867992
+        }
+      ],
+      "top5_sum": 12.533041592397229,
+      "top5_share_net": 0.9893749786394548,
+      "top5_share_gross": 0.4527914074216489
+    }
+  },
+  "T_ge8": {
+    "delta_data_zero_minus_post": {
+      "n": 63,
+      "rows": 795,
+      "gains": 42,
+      "regressions": 21,
+      "ties": 0,
+      "net": 104.9179056569959,
+      "gross_gain": 160.31113590316352,
+      "gross_regression": -55.393230246167604,
+      "median": 0.4227987751931841,
+      "q1": -0.2625062275936192,
+      "q3": 2.791524369739748,
+      "top5_gain": [
+        {
+          "galaxy": "IC2574",
+          "N": 34,
+          "T": 9,
+          "SBeff_Lsun_pc2": 15.88,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 21.339601846911222
+        },
+        {
+          "galaxy": "UGC00128",
+          "N": 22,
+          "T": 8,
+          "SBeff_Lsun_pc2": 20.36,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 19.750271708230486
+        },
+        {
+          "galaxy": "D631-7",
+          "N": 16,
+          "T": 10,
+          "SBeff_Lsun_pc2": 20.93,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 11.363093686381006
+        },
+        {
+          "galaxy": "DDO168",
+          "N": 10,
+          "T": 10,
+          "SBeff_Lsun_pc2": 18.23,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 10.571998213662638
+        },
+        {
+          "galaxy": "UGC05986",
+          "N": 15,
+          "T": 9,
+          "SBeff_Lsun_pc2": 76.71,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 10.011630201443023
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -14.297427637248369
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -13.036236171005442
+        },
+        {
+          "galaxy": "UGC00731",
+          "N": 12,
+          "T": 10,
+          "SBeff_Lsun_pc2": 25.63,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -9.36340882494953
+        },
+        {
+          "galaxy": "UGC00191",
+          "N": 9,
+          "T": 9,
+          "SBeff_Lsun_pc2": 50.21,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -4.008428070995922
+        },
+        {
+          "galaxy": "NGC0055",
+          "N": 21,
+          "T": 9,
+          "SBeff_Lsun_pc2": 54.55,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -3.6493894644499605
+        }
+      ],
+      "top5_sum": 73.03659565662838,
+      "top5_share_net": 0.6961308958587501,
+      "top5_share_gross": 0.4555927774147042
+    },
+    "delta_penalized_zero_minus_post": {
+      "n": 63,
+      "rows": 795,
+      "gains": 43,
+      "regressions": 20,
+      "ties": 0,
+      "net": 88.57718578186784,
+      "gross_gain": 158.3098652158895,
+      "gross_regression": -69.73267943402165,
+      "median": 0.6582117057049004,
+      "q1": -0.1777266833507931,
+      "q3": 3.1421687253115884,
+      "top5_gain": [
+        {
+          "galaxy": "IC2574",
+          "N": 34,
+          "T": 9,
+          "SBeff_Lsun_pc2": 15.88,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 24.179621616415645
+        },
+        {
+          "galaxy": "D631-7",
+          "N": 16,
+          "T": 10,
+          "SBeff_Lsun_pc2": 20.93,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 13.427720286192269
+        },
+        {
+          "galaxy": "DDO168",
+          "N": 10,
+          "T": 10,
+          "SBeff_Lsun_pc2": 18.23,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 11.122202414658773
+        },
+        {
+          "galaxy": "UGC05986",
+          "N": 15,
+          "T": 9,
+          "SBeff_Lsun_pc2": 76.71,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 9.630412253934244
+        },
+        {
+          "galaxy": "DDO154",
+          "N": 12,
+          "T": 10,
+          "SBeff_Lsun_pc2": 19.99,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 8.492430666546937
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -16.49864339286023
+        },
+        {
+          "galaxy": "UGC00191",
+          "N": 9,
+          "T": 9,
+          "SBeff_Lsun_pc2": 50.21,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -14.789234925535098
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -13.649744085984665
+        },
+        {
+          "galaxy": "UGC00731",
+          "N": 12,
+          "T": 10,
+          "SBeff_Lsun_pc2": 25.63,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -9.175887132935031
+        },
+        {
+          "galaxy": "UGC08490",
+          "N": 30,
+          "T": 9,
+          "SBeff_Lsun_pc2": 124.98,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -4.38896633086015
+        }
+      ],
+      "top5_sum": 66.85238723774786,
+      "top5_share_net": 0.7547359587871763,
+      "top5_share_gross": 0.42228819503181486
+    },
+    "delta_data_per_row": {
+      "n": 63,
+      "rows": 795,
+      "gains": 42,
+      "regressions": 21,
+      "ties": 0,
+      "net": 5.243241600672483,
+      "gross_gain": 11.204069687548706,
+      "gross_regression": -5.960828086876225,
+      "median": 0.06692281606191454,
+      "q1": -0.027536683987252036,
+      "q3": 0.22063099747337755,
+      "top5_gain": [
+        {
+          "galaxy": "DDO168",
+          "N": 10,
+          "T": 10,
+          "SBeff_Lsun_pc2": 18.23,
+          "bulge_template": 0,
+          "delta_data_per_row": 1.057199821366264
+        },
+        {
+          "galaxy": "UGC00891",
+          "N": 5,
+          "T": 9,
+          "SBeff_Lsun_pc2": 19.09,
+          "bulge_template": 0,
+          "delta_data_per_row": 0.9793411974277945
+        },
+        {
+          "galaxy": "UGC00128",
+          "N": 22,
+          "T": 8,
+          "SBeff_Lsun_pc2": 20.36,
+          "bulge_template": 0,
+          "delta_data_per_row": 0.8977396231013857
+        },
+        {
+          "galaxy": "D631-7",
+          "N": 16,
+          "T": 10,
+          "SBeff_Lsun_pc2": 20.93,
+          "bulge_template": 0,
+          "delta_data_per_row": 0.7101933553988129
+        },
+        {
+          "galaxy": "DDO154",
+          "N": 12,
+          "T": 10,
+          "SBeff_Lsun_pc2": 19.99,
+          "bulge_template": 0,
+          "delta_data_per_row": 0.6924184270276612
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_data_per_row": -1.787178454656046
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_data_per_row": -1.6295295213756802
+        },
+        {
+          "galaxy": "UGC00731",
+          "N": 12,
+          "T": 10,
+          "SBeff_Lsun_pc2": 25.63,
+          "bulge_template": 0,
+          "delta_data_per_row": -0.7802840687457943
+        },
+        {
+          "galaxy": "UGC00191",
+          "N": 9,
+          "T": 9,
+          "SBeff_Lsun_pc2": 50.21,
+          "bulge_template": 0,
+          "delta_data_per_row": -0.44538089677732473
+        },
+        {
+          "galaxy": "UGC07261",
+          "N": 7,
+          "T": 8,
+          "SBeff_Lsun_pc2": 39.16,
+          "bulge_template": 0,
+          "delta_data_per_row": -0.21492311894918828
+        }
+      ],
+      "top5_sum": 4.336892424321918,
+      "top5_share_net": 0.8271395359248143,
+      "top5_share_gross": 0.3870818858920155
+    },
+    "delta_penalized_per_row": {
+      "n": 63,
+      "rows": 795,
+      "gains": 43,
+      "regressions": 20,
+      "ties": 0,
+      "net": 3.8641166102190097,
+      "gross_gain": 11.585681580243149,
+      "gross_regression": -7.721564970024139,
+      "median": 0.07890965475376,
+      "q1": -0.023547164173806208,
+      "q3": 0.2305491090609499,
+      "top5_gain": [
+        {
+          "galaxy": "DDO168",
+          "N": 10,
+          "T": 10,
+          "SBeff_Lsun_pc2": 18.23,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 1.1122202414658773
+        },
+        {
+          "galaxy": "UGC00891",
+          "N": 5,
+          "T": 9,
+          "SBeff_Lsun_pc2": 19.09,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 1.021249131017612
+        },
+        {
+          "galaxy": "D631-7",
+          "N": 16,
+          "T": 10,
+          "SBeff_Lsun_pc2": 20.93,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 0.8392325178870168
+        },
+        {
+          "galaxy": "IC2574",
+          "N": 34,
+          "T": 9,
+          "SBeff_Lsun_pc2": 15.88,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 0.7111653416592837
+        },
+        {
+          "galaxy": "DDO154",
+          "N": 12,
+          "T": 10,
+          "SBeff_Lsun_pc2": 19.99,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 0.7077025555455781
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC02259",
+          "N": 8,
+          "T": 8,
+          "SBeff_Lsun_pc2": 47.08,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -2.062330424107529
+        },
+        {
+          "galaxy": "UGC04325",
+          "N": 8,
+          "T": 9,
+          "SBeff_Lsun_pc2": 41.0,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -1.706218010748083
+        },
+        {
+          "galaxy": "UGC00191",
+          "N": 9,
+          "T": 9,
+          "SBeff_Lsun_pc2": 50.21,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -1.6432483250594554
+        },
+        {
+          "galaxy": "UGC00731",
+          "N": 12,
+          "T": 10,
+          "SBeff_Lsun_pc2": 25.63,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -0.7646572610779193
+        },
+        {
+          "galaxy": "UGC07690",
+          "N": 7,
+          "T": 10,
+          "SBeff_Lsun_pc2": 184.01,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -0.22329966852010205
+        }
+      ],
+      "top5_sum": 4.391569787575368,
+      "top5_share_net": 1.1365003260930222,
+      "top5_share_gross": 0.3790514832605301
+    }
+  },
+  "T_lt8": {
+    "delta_data_zero_minus_post": {
+      "n": 90,
+      "rows": 2371,
+      "gains": 56,
+      "regressions": 34,
+      "ties": 0,
+      "net": 318.5181102887724,
+      "gross_gain": 963.153264317221,
+      "gross_regression": -644.6351540284486,
+      "median": 2.3830086459201016,
+      "q1": -1.40422508678874,
+      "q3": 7.580827083900091,
+      "top5_gain": [
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 141.36564094390042
+        },
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 134.62120183464026
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 107.91106390773615
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": 85.94911681454073
+        },
+        {
+          "galaxy": "NGC1003",
+          "N": 36,
+          "T": 6,
+          "SBeff_Lsun_pc2": 140.87,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": 48.15814302003457
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -146.51365673771318
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -133.5948104123413
+        },
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -90.60165200934188
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_data_zero_minus_post": -66.94194768778058
+        },
+        {
+          "galaxy": "UGC06787",
+          "N": 71,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1891.6,
+          "bulge_template": 1,
+          "delta_data_zero_minus_post": -55.64402900231039
+        }
+      ],
+      "top5_sum": 518.0051665208521,
+      "top5_share_net": 1.6262973745864004,
+      "top5_share_gross": 0.5378221573988702
+    },
+    "delta_penalized_zero_minus_post": {
+      "n": 90,
+      "rows": 2371,
+      "gains": 50,
+      "regressions": 40,
+      "ties": 0,
+      "net": 207.17120913076695,
+      "gross_gain": 924.2613170149131,
+      "gross_regression": -717.0901078841462,
+      "median": 1.516144024477514,
+      "q1": -3.4161375935936746,
+      "q3": 6.68396226955681,
+      "top5_gain": [
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 138.83567086737526
+        },
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 120.5224149910357
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 110.96363570890702
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": 87.92279878538557
+        },
+        {
+          "galaxy": "NGC1003",
+          "N": 36,
+          "T": 6,
+          "SBeff_Lsun_pc2": 140.87,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": 48.18989466245256
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -147.00105277869488
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -134.28508896548192
+        },
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -101.34341818187897
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_penalized_zero_minus_post": -68.94735813691875
+        },
+        {
+          "galaxy": "UGC06787",
+          "N": 71,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1891.6,
+          "bulge_template": 1,
+          "delta_penalized_zero_minus_post": -51.94729271606775
+        }
+      ],
+      "top5_sum": 506.4344150151561,
+      "top5_share_net": 2.444521210934737,
+      "top5_share_gross": 0.5479342321182362
+    },
+    "delta_data_per_row": {
+      "n": 90,
+      "rows": 2371,
+      "gains": 56,
+      "regressions": 34,
+      "ties": 0,
+      "net": 13.135659859458094,
+      "gross_gain": 30.185140170433254,
+      "gross_regression": -17.04948031097516,
+      "median": 0.1102731644090301,
+      "q1": -0.08347424611282511,
+      "q3": 0.41038162849859916,
+      "top5_gain": [
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_data_per_row": 4.206912557332508
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_data_per_row": 2.295980083143322
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_data_per_row": 1.9988166701055983
+        },
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_data_per_row": 1.9365156293684989
+        },
+        {
+          "galaxy": "F571-8",
+          "N": 13,
+          "T": 5,
+          "SBeff_Lsun_pc2": 825.71,
+          "bulge_template": 0,
+          "delta_data_per_row": 1.418399346901258
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_data_per_row": -3.484678923436226
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_data_per_row": -2.3907838459921638
+        },
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_data_per_row": -2.1546125990840173
+        },
+        {
+          "galaxy": "UGC02487",
+          "N": 17,
+          "T": 0,
+          "SBeff_Lsun_pc2": 818.14,
+          "bulge_template": 1,
+          "delta_data_per_row": -1.177616530102296
+        },
+        {
+          "galaxy": "UGC02953",
+          "N": 115,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1544.65,
+          "bulge_template": 1,
+          "delta_data_per_row": -1.1616940035855765
+        }
+      ],
+      "top5_sum": 11.856624286851185,
+      "top5_share_net": 0.9026287536148431,
+      "top5_share_gross": 0.39279672779074604
+    },
+    "delta_penalized_per_row": {
+      "n": 90,
+      "rows": 2371,
+      "gains": 50,
+      "regressions": 40,
+      "ties": 0,
+      "net": 8.227433632410966,
+      "gross_gain": 29.254824686426137,
+      "gross_regression": -21.02739105401517,
+      "median": 0.08054983677244737,
+      "q1": -0.14151733995935917,
+      "q3": 0.3303398097527147,
+      "top5_gain": [
+        {
+          "galaxy": "IC4202",
+          "N": 32,
+          "T": 4,
+          "SBeff_Lsun_pc2": 391.59,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 3.7663254684698657
+        },
+        {
+          "galaxy": "F571-8",
+          "N": 13,
+          "T": 5,
+          "SBeff_Lsun_pc2": 825.71,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 2.459212948733457
+        },
+        {
+          "galaxy": "UGC03580",
+          "N": 47,
+          "T": 1,
+          "SBeff_Lsun_pc2": 614.94,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 2.3609284193384474
+        },
+        {
+          "galaxy": "UGC02916",
+          "N": 43,
+          "T": 2,
+          "SBeff_Lsun_pc2": 2425.66,
+          "bulge_template": 1,
+          "delta_penalized_per_row": 2.04471625082292
+        },
+        {
+          "galaxy": "NGC2403",
+          "N": 73,
+          "T": 6,
+          "SBeff_Lsun_pc2": 341.06,
+          "bulge_template": 0,
+          "delta_penalized_per_row": 1.9018585050325378
+        }
+      ],
+      "top5_regression": [
+        {
+          "galaxy": "NGC0247",
+          "N": 26,
+          "T": 7,
+          "SBeff_Lsun_pc2": 33.79,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -3.8978237762261143
+        },
+        {
+          "galaxy": "NGC5055",
+          "N": 28,
+          "T": 4,
+          "SBeff_Lsun_pc2": 1383.02,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -2.462405647747098
+        },
+        {
+          "galaxy": "UGC09133",
+          "N": 68,
+          "T": 2,
+          "SBeff_Lsun_pc2": 1284.78,
+          "bulge_template": 1,
+          "delta_penalized_per_row": -2.1617801879219836
+        },
+        {
+          "galaxy": "UGC02487",
+          "N": 17,
+          "T": 0,
+          "SBeff_Lsun_pc2": 818.14,
+          "bulge_template": 1,
+          "delta_penalized_per_row": -1.4932258846553803
+        },
+        {
+          "galaxy": "NGC3992",
+          "N": 9,
+          "T": 4,
+          "SBeff_Lsun_pc2": 360.44,
+          "bulge_template": 0,
+          "delta_penalized_per_row": -1.283585888635668
+        }
+      ],
+      "top5_sum": 12.533041592397229,
+      "top5_share_net": 1.5233233292851915,
+      "top5_share_gross": 0.42840938979246046
+    }
+  },
+  "totals": {
+    "post_data_chi2": 15113.391982722318,
+    "zero_data_chi2": 15536.827998668086,
+    "post_prior": 2370.896673394076,
+    "zero_prior": 2243.2090523609427,
+    "post_penalized": 17484.288656116394,
+    "zero_penalized": 17780.03705102903,
+    "NFW_data_chi2": 11043.016050092694,
+    "NFW_prior": 1083.298778694866
+  }
+}

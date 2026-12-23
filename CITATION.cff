@@ -1,21 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the manuscript."
+message: "If you use this research, please cite the archived preprint."
 title: "A Hubble-Scale Test of Dark Matter: Galactic Gravity, Halo Equilibria, and Formation Limits"
+type: software
 authors:
   - family-names: Abelli
     given-names: Jason
-version: "1.2.4"
-date-released: 2026-12-22
-doi: "10.5281/zenodo.25549236"
+    orcid: "https://orcid.org/0009-0009-3321-6530"
+version: 1.2.5
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25554399"
 repository-code: "https://github.com/Jaybell31/hubble-scale-dark-matter"
-type: software
+url: "https://jaybell31.github.io/hubble-scale-dark-matter/"
+license: MIT
 preferred-citation:
-  type: manuscript
+  type: article
   title: "A Hubble-Scale Test of Dark Matter: Galactic Gravity, Halo Equilibria, and Formation Limits"
   authors:
     - family-names: Abelli
       given-names: Jason
+      orcid: "https://orcid.org/0009-0009-3321-6530"
   year: 2026
-  version: "1.2.4"
-  doi: "10.5281/zenodo.25549236"
-  url: "https://doi.org/10.5281/zenodo.25549236"
+  doi: "10.5281/zenodo.25554399"
+keywords: [SPARC, QUMOND, radial acceleration relation, MUSE-DARK III, KiDS-1000, biharmonic filter, Abel inversion]

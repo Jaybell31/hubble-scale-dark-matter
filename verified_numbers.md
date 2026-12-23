@@ -145,3 +145,6 @@ IC2574 1.921638 vs 30.492175; NGC3893 0.597852 vs 0.785501; UGC11455 3.638275 vs
 
 ### v1.2.3 additions (diagnostic inputs only)
 UGC11455: authentic observational image replaced the stellar-map fallback; unchanged nominal SPARC distance 78.6 Mpc, R_min=0.62 kpc, lambda_p=1.3665288930007262 kpc and two archived fixed-nuisance winners 0.8201 and 0.0008330 kpc. NGC7814 first/last observed speeds 265 ±15 and 214 ±4.87 km/s, fixed filter 290.72054 and 191.76599, profiled filter 314.15511 and 206.59672; NGC5055 peak/end 206 and 172 km/s, profiled filter end 180.97002. These are archive-derived diagnostic numbers used in OPEN_PROBLEMS.md, not new fits or proof of any proposed mechanism.
+
+### v1.2.5 matched numerical zero-length diagnostic
+153 galaxies and 3166 exact matched row masks; all optimizers report convergence. Unfiltered higher-acceleration data chi2 15536.827998668086, prior 2243.2090523609427, combined 17780.03705102903, data/row 4.907399873236919. Post-filter and NFW archived results unchanged. Exact analytical contact +F/3 plus PV, finite radial/angular numerical quadrature, five spot checks only. 98/55 data wins/losses and 93/60 penalized. See the complete paired CSV and companion verifier; no prospective or uniformly certified error claim.

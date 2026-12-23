@@ -1,0 +1,49 @@
+{
+  "scope": "One local core, exact original six verifier files unchanged; fresh full tier suite success, plus paired numerical aggregation. Adjacent log creation time difference includes shell launch and any shared-one-core compilation/visual check work. Not pure uninterrupted CPU timings. Subsequent optional duplicate default LaTeX call failed due missing system format, but actual isolated-format final 2-pass LaTeX independently succeeded earlier and all 24 pages were re-rendered and visually inspected; final PDF exact checksum below.",
+  "results": {
+    "verify_dm": {
+      "verified_exit": 0,
+      "measured_launch_to_next_seconds": 0.082498,
+      "log_sha256": "0bd7b5fca048b0491517e66a506dae718a9a8600d079dccc7846961200727b47",
+      "script_sha256": "a0caab54b905512f54fb6448ecb0a1e7386f6efb9c2fff7f0cc026bce26e67ab"
+    },
+    "verify_response": {
+      "verified_exit": 0,
+      "measured_launch_to_next_seconds": 0.04,
+      "log_sha256": "b5d4bcd514c595d79e7ea7a3c2b1f776e08125ccb35f944ad1ed6cab0340f62d",
+      "script_sha256": "0148d6bf794f3a139e4eb0d3507144c12251d5cf1365b10a1c8c86db56803a29"
+    },
+    "verify_diagnostics": {
+      "verified_exit": 0,
+      "measured_launch_to_next_seconds": 0.064002,
+      "log_sha256": "910fff067a210d349ddf487a464264120b82c95f77ec3b2a825f139cceecc259",
+      "script_sha256": "52d86439e6696b3a03629b7dd1539a3079b5d17844f156a42233193eee147b1a"
+    },
+    "verify_compact": {
+      "verified_exit": 0,
+      "measured_launch_to_next_seconds": 257.928616,
+      "log_sha256": "10ca989609ed940fe618bf3a4550086c0e2c875031e8046f65bc28d77e10f429",
+      "script_sha256": "493f23475042c5e3844b0560ed6a111fb7d6d68fc6d46a6f9b9a5493b38612bb"
+    },
+    "verify_ordering": {
+      "verified_exit": 0,
+      "measured_launch_to_next_seconds": 7.632137,
+      "log_sha256": "c9c79087d6a4dcd16ec24a221ed307f5a6a7723f9b08e4726277a5a7de589989",
+      "script_sha256": "9c53a558e5128e798d82102b1cde4eca2fac1282779c248ecd77ff70509a3a37"
+    },
+    "verify_projected": {
+      "verified_exit": 0,
+      "measured_launch_to_next_seconds": 37.947915,
+      "log_sha256": "60382c3704dc1fb70c1ca5e51aefc525d3a446fa01ec6959184898b1569678ab",
+      "script_sha256": "d51df50f1e1f8c25d957a6a6d5ef4a75f13ead24871870b7960edc51f35aefff"
+    },
+    "verify_sparc_lambda0": {
+      "verified_exit": 0,
+      "measured_launch_to_next_seconds": 0.036001,
+      "log_sha256": "83f121e01df5e82c132c840d9b82d3516e76417a1c31727150f5a2946669daa1",
+      "script_sha256": "458635785d3d1cd73f2d1439cf3abd6787b878f1cfacbe9d70a156fbbbb3cf0d"
+    }
+  },
+  "final_pdf_sha": "1c9da043a362f76a8df4825bceca1089a2bf1db4326119005f33f3a9c4491000",
+  "arxiv_source_sha": "1f439b079028ff7c0870a98c303840499900e2eba3fc7e9794f56c9fccc73ae4"
+}

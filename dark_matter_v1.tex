@@ -14,12 +14,11 @@
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
 \title{A Hubble-Scale Test of Dark Matter: Galactic Gravity, Halo Equilibria, and Formation Limits}
 \author{Jason Abelli\\[-1pt]\small Independent Researcher $\cdot$ \href{mailto:jasonabelli@hotmail.com}{jasonabelli@hotmail.com}}
-\date{22 December 2026 $\cdot$ Version 1.2.4}
+\date{23 December 2026 $\cdot$ Version 1.2.5}
 \begin{document}
 \maketitle
 \begin{abstract}
-The apparent-horizon scale $cH(z)$ motivates a cross-scale hypothesis connecting galactic gravity to cosmological dynamics. We test its galactic end using a fixed-coefficient weak-field relation between baryonic mass, asymptotic rotation speed and smoothing length, $\lambda V_\infty^2=\alpha GM_b$, with $\alpha=(2\pi\sqrt2)^{-1}$. A zero-safe quasi-linear flux has the sharp global modulus $|\mathbf f(\mathbf g_2)-\mathbf f(\mathbf g_1)|\le\sqrt{2a_0|\mathbf g_2-\mathbf g_1|}$. The squared spatial resolvent excludes ordinary single-stage scalar spectral mixtures but does not identify the number of stages or their causal clocks. For uniform baryon balls of radius $0<R_b\le3\lambda/4$, post-filtering forces a central density minimum incompatible with a nonnegative stationary isotropic material halo. A distinct split-filter ordering has a central volume peak for smooth presmoothed cores; at $R_b=\lambda/3$ its dimensionless projected phantom column has $S''(0)<-6.80$, certified with analytic tails and outward intervals. Untruncated finite-anisotropy-radius particle realizations also face an outer-boundary obstruction.
-In a descriptive four-bin MUSE-DARK III comparison, the Hubble-rate shape at the higher fixed acceleration anchor (approximately $2cH_0/(3\pi)$) gives $\chi^2=4.063$, within $0.138$ of its free-amplitude minimum, against $245.902$ and $538.035$ for similarly anchored future-horizon and constant prescriptions. Conversely, in the saved 153-galaxy SPARC profiled fits NFW outperforms the isolated filter (with two additional halo parameters per galaxy, and nuisance parameters profiled in both); the subset advantage reverses after penalties. KiDS sensitivity to a $0.1$ Mpc softened environmental component motivates an independent external-field test, not a measured taper. An assumed $a_0\propto H$ predicts $\lambda\propto H^{-1/2}$ at fixed mass while a conditional early-radiation limit and vacuum-exchange positivity obstruction delimit any cosmological completion. We provide explicit falsifiers, standalone Python and interval verification, and a roadmap for dynamical dark energy and continuum/quantum gravity. No completed dark-sector identification, covariant theory, or full cosmological fit is claimed.
+Filter order changes the core geometry of a nonlinear gravitational response. For uniform baryon balls with $0<R_b\le3\lambda/4$, post-filtering forces a central density minimum incompatible with stationary isotropic nonnegative particle halos; a split ordering instead produces a central peak, with dimensionless projected phantom curvature $S''(0)<-6.80$ at $R_b=\lambda/3$. We test a fixed-coefficient weak-field model motivated by the apparent-horizon scale $cH(z)$, with $\lambda V_\infty^2=(2\pi\sqrt2)^{-1}GM_b$. Its squared resolvent excludes ordinary single-stage scalar spectral mixtures without identifying causal stage count. In a four-bin MUSE-DARK III shape diagnostic, independently free-amplitude Hubble, future-horizon and constant laws give $\chi^2=3.93,9.76,30.14$ (fixed higher Hubble anchor $4.06$). On the matched 153-galaxy SPARC sample, finite post-filtering improves the numerically evaluated contact-corrected unfiltered limit by $\Delta\chi^2=-423.436$ ($2.73\%$) and $-295.748$ ($1.66\%$) after nuisance penalties (post minus unfiltered). Profiled data $\chi^2/N$ is $4.774$ versus $4.907$, while NFW gives $3.488$ with two additional halo parameters per galaxy. The heterogeneous finite-length improvement does not establish a competitive full-sample NFW fit. We provide falsifiers and reproducible arithmetic tests without claiming a covariant or completed dark-sector theory.
 \end{abstract}
 
 \section{Field equation and observational hypotheses}
@@ -480,7 +479,7 @@ decaying perturbation. The nonlinear map for an external field is
 still evaluated on the full specified field before subtraction;
 this is not a derivation of cosmological external-field dynamics.
 Integration by parts retains the disk jump in a thin limit.
-The fiducial continuation uses signed gas and stellar $V|V|/R$ profiles, spherical bulges and exponential disk heights $.15$ and $.196R_d^{.633}$ in kpc for gas and stars. The continuation is not equivalent to an independently resolved three-dimensional baryon map. Surface-brightness reconstruction and fixed versus profiled nuisance parameters are separate modelling choices. The following table is a retrospective reaggregation of saved fit outputs, not a new dynamical integration or survey refit.
+The fiducial continuation uses signed gas and stellar $V|V|/R$ profiles, spherical bulges and exponential disk heights $.15$ and $.196R_d^{.633}$ in kpc for gas and stars. The continuation is not equivalent to an independently resolved three-dimensional baryon map. Surface-brightness reconstruction and fixed versus profiled nuisance parameters are separate modelling choices. The following table retains the retrospective saved fit outputs and adds one new matched-geometry numerical zero-length control. No new independent data are used.
 
 \begin{table}[ht]
 \centering
@@ -490,10 +489,11 @@ Model & Fixed & Profiled & Profiled split & Prior cost\\\midrule
 NFW &6.210&3.488&3.315&1083\\
 3D lower &63.059&4.866&3.397&2136\\
 3D higher &54.727&4.774&3.297&2371\\
+Unfiltered 3D higher &54.490&4.907&3.366&2243\\
 Brightness lower &63.764&5.218&3.526&2307\\
 Brightness higher &55.548&5.177&3.455&2562\\\bottomrule
 \end{tabular}
-\caption{SPARC \cite{sparc}: first three score columns give data $\chi^2$ per included row; the final column is the total saved prior cost for the full profiled sample (153 of 175 systems and 3166 rows). The 31-system split has 582 rows. Accelerations are 1.0422453 and 1.3896604 in $10^{-10}$ m s$^{-2}$. NFW halo parameters \cite{nfw} are fitted throughout; the concentration prior uses Planck-era calibration \cite{dutton}. Profiling uses each galaxy's own data including in the split.}
+\caption{SPARC \cite{sparc}: first three score columns give data $\chi^2$ per included row; the final column is the total prior cost for the full profiled sample (153 of 175 systems and 3166 rows). The 31-system split has 582 rows. Accelerations are 1.0422453 and 1.3896604 in $10^{-10}$ m s$^{-2}$. NFW halo parameters \cite{nfw} are fitted throughout; the concentration prior uses Planck-era calibration \cite{dutton}. Profiling uses each galaxy's own data including in the split.}
 \end{table}
 
 At the profiled fits, the 31-system higher-acceleration case
@@ -503,6 +503,46 @@ includes the NFW concentration penalty; neither subtraction is a
 fresh matched-prior refit or out-of-sample prediction. The full-153 comparison gives higher-filter minus NFW $+4070.375933$ in data $\chi^2$ and $+5357.973827$ after saved penalties. The direction
 of the data-only subset edge does not settle the model comparison. Across the full sample the NFW model uses two halo shape parameters per galaxy (306 in total); the isolated fixed-coefficient post-filter model has no per-galaxy halo shape parameters. Both still profile baryonic and observational nuisance parameters, so this is not a comparison of 306 total parameters against zero total parameters. The unfavorable full-sample result is retained and no penalized or predictive advantage is claimed.
 
+
+\subsection{Matched zero-length control and heterogeneity}
+For a decaying isolated flux, take the $\lambda\downarrow0$ limit of the original tensor, not a zero substitution in the quadrature. Decompose
+\[
+F_3 I-3F_4\mathbf n\mathbf n^T
+=F_3(I-3\mathbf n\mathbf n^T)+3(F_3-F_4)\mathbf n\mathbf n^T.
+\]
+The second term tends distributionally to a local contact: the angular mean of $3\mathbf n\mathbf n^T$ is $I$, and $\int_0^\infty(F_3-F_4)\,\dd x/x=\Gamma(3)/6=1/3$. The first term is the principal value (PV) integral with the observation-point Cartesian flux subtracted in a neighborhood, because $\langle I-3\mathbf n\mathbf n^T\rangle=0$. Hence
+\[
+\mathbf g_M^{(0)}(\mathbf x)=\frac{\mathbf f(\mathbf x)}3+
+\mathrm{PV}\int\frac{I-3\mathbf n\mathbf n^T}{4\pi s^3}\mathbf f(\mathbf y)\,\dd^3y .
+\]
+The local subtraction makes the integrand integrable for a locally H\"older flux of any positive exponent (the sharp modulus above suffices). The far flux of the reconstructed isolated source is $O(s^{-1})$. The finite-height continuation is locally continuous through its interpolation knots; this argument does not authorize a jump across an unmodeled thin sheet or remove a nondecaying boundary term. In particular, setting $F_3=F_4=1$ on the old finite log grid would lose the $+\mathbf f/3$ contact.
+
+The numerical control retains the higher acceleration, identical frozen 3D geometry, $N=768$ Bessel continuation, signed gas, disk and bulge templates, stellar-amplitude spline, distance/inclination treatment, same 153 galaxies and 3166 retained rows, bounds, starts and original nuisance penalty. The nominal stellar mass-to-light factors $0.5$ and $0.7$ share one profiled logarithmic multiplier (not independently fitted disk and bulge factors); distance and inclination are the other two profiled pulls. All 153 optimizers reported convergence and no retained force was nonpositive. On the original finite relative-radius log grid $[-9,6]$ with $100\times16\times24$ nodes, the unfiltered numerical control scores $15536.828$ data and $2243.209$ prior, total $17780.037$. Finite post-filter scores $15113.392$, $2370.897$, total $17484.289$. NFW remains substantially better ($11043.016$ data, $1083.299$ prior, total $12126.315$). The zero-minus-finite data advantage is $423.436$ and penalized advantage $295.748$ in the sign convention $\Delta=\chi^2_{\lambda=0}-\chi^2_{\mathrm{post}}$ (positive favors finite length). Fixed nuisances actually reverse the aggregate direction ($54.490$ vs $54.727$ per row), so no universal improvement is claimed.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Galaxy & $N$ & $\Delta$ data & $\Delta$ penalized\\\midrule
+NGC 2403 &73&141.366&138.836\\
+IC 4202 &32&134.621&120.522\\
+UGC 03580 &47&107.911&110.964\\
+UGC 02916 &43&85.949&87.923\\
+NGC 1003 &36&48.158&48.190\\\midrule
+UGC 09133 &68&-146.514&-147.001\\
+UGC 02953 &115&-133.595&-134.285\\
+NGC 0247 &26&-90.602&-101.343\\
+NGC 5055 &28&-66.942&-68.947\\
+UGC 06787 &71&-55.644&-51.947\\\bottomrule
+\end{tabular}
+\caption{Largest five absolute galaxy-total gains and regressions by data $\Delta$ (the same membership for penalized $\Delta$ in this comparison). Positive means a lower post-filter score. Each galaxy contributes a different number of rows, and these are retrospective conditional fits. A machine-readable table supplies all 153 galaxies and both per-row deltas.}
+\end{table}
+
+Data $\Delta$ is positive in 98 galaxies and negative in 55, median $0.813$ (interquartile interval $[-0.713,6.200]$); penalized $\Delta$ is positive in 93 and negative in 60, median $0.861$ ($[-1.385,5.106]$). There were no ties at stored precision. The largest five data gains sum to $518.005$, or $122.33\%$ of the net gain $423.436$ and $46.11\%$ of gross positive gains $1123.464$: losses elsewhere explain the share above $100\%$. Their penalized counterparts sum to $506.434$, or $171.24\%$ of net $295.748$ and $46.78\%$ of gross positive $1082.571$. The equal-galaxy data-$\Delta/N$ median is $0.0797$ ($[-0.0667,0.2967]$); penalized $0.0789$ ($[-0.1238,0.2762]$). These are empirical quartiles with linear interpolation between ordered entries, not confidence intervals.
+
+Exploratory catalog splits use the actual nonzero bulge template flag and effective surface brightness $S_{\rm eff}$ in solar luminosities per square parsec. Bulgeless systems with $S_{\rm eff}<100$ (77) have 49 data wins and net $\Delta=3.875$; the remaining 76 have 49 and $419.561$. The 31 nonzero-bulge-template systems have 19 wins and net $86.019$; the 122 zero-template systems have 79 and $337.417$. Late catalog types $T\ge8$ (63) have 42 wins and $104.918$ net, versus 56 of 90 and $318.518$ for $T<8$. These cuts are descriptive, not a prospective test or morphology-induced mechanism. Both large wins and large losses occur in bulged or bright systems.
+
+Numerical sensitivity was checked by refitting five previously illustrated cases with a $200\times24\times40$ grid and then a $240\times24\times40$ grid extended to log-relative radius $[-11,8]$. The largest change of the five profiled data scores was $0.326$ and then $0.024$; largest velocities changed by $0.0110$ and then $0.00181$ km/s. A spherical Plummer field, for which the longitudinal response equals the radial flux, reproduced that response to relative $4.37\times10^{-5}$ at the original grid and $1.70\times10^{-6}$ in a finer numerical run. The five comparisons and the contact guard support numerical consistency; they are not an outward all-galaxy quadrature-error bound or proof of global optimizer minima. The new control is distinct from an algebraic midplane approximation.
 
 The five selected examples in Fig.~\ref{fig:galaxy-gallery} intentionally contrast two lower-residual cases, one length-identification stress test, and two losses. In IC~2574 and NGC~3893 the archived profiled filter data $\chi^2/N$ is $1.9216$ and $0.5979$, compared with $30.4922$ and $0.7855$ for NFW on exactly the same retained rows. They have no additional per-galaxy halo shape parameter in the fixed-coefficient law, but \emph{both} fits use profiled nuisance values. IC~2574 in particular has a poor fixed-nuisance filter cost, so the lower profiled residual cannot be described as a parameter-free prediction. The selection uses already-known fit results and is neither representative nor a prospective test. UGC~11455's separately archived fixed-nuisance length scans have two minima and switch winners between $0.8201$ and $0.0008330$ kpc at the two acceleration anchors; $R_{\min}=0.62$ kpc and the nominal catalog $\lambda_p=1.3665$ kpc. The local rival is $17.59$ or $17.69$ data-$\chi^2$ units above each winner, respectively. The inset plots those actual scans, not nonexistent alternate velocity predictions.
 
@@ -702,14 +742,14 @@ Jason Abelli formulated the research questions, selected comparisons and directe
 
 \appendix
 \section{Numerical and mathematical audit trail}
-The companion standalone standard-library Python checker reproduces a synthetic observational-relation fixture, exact rational constants used in the compact-source obstruction, and selected algebraic diagnostics. Supplemental verifiers reproduce the static scalar-response coefficient controls, 512/896-bit compact-ball uniform-radius bounds, filter-order central bounds (including the tighter radial collapse) and four-bin redshift numerical diagnostic. The sharp flux and conditional horizon identities have additional exact rational controls in the main standard-library checker. They do not rerun the rotation curve or lensing fits, certify every physical premise, or provide continuum stability. The saved fitted-score sums were independently reaggregated from matching stored rows; they are not new fits or predictions. The fit figures show derived archived results under the original public inputs and selection assumptions; the core-ordering figure is a numerical illustration of the stated uniform-ball model. Plotting sources, small attributed galaxy figure-value tables and image provenance accompany this revision. The standard-library companion \texttt{simulate\_profile.py} evaluates the spherical Plummer force, unfiltered response, post-filtered and split-filtered radial curves for a user-supplied mass, scale radius and redshift. It uses numerical quadrature with explicit refinement diagnostics and keeps the same unsmoothed Newtonian baryon force in every curve. Its default flat matter--$\Lambda$ Hubble background and $H_0=67.4$ are explicit assumptions. This optional simulation is not an interval theorem, galaxy refit or general nonspherical model. No raw private research data is redistributed in this bundle. Public observational sources include SPARC \cite{sparc}, KiDS-1000 \cite{kids}, and the four published MUSE-DARK III summaries \cite{ciocan,logue}. No new independent THINGS or LITTLE THINGS map analysis is claimed. A separate verified-number ledger specifies the numerical checks and their scope.
+The companion standalone standard-library Python checker reproduces a synthetic observational-relation fixture, exact rational constants used in the compact-source obstruction, and selected algebraic diagnostics. Supplemental verifiers reproduce the static scalar-response coefficient controls, 512/896-bit compact-ball uniform-radius bounds, filter-order central bounds (including the tighter radial collapse) and four-bin redshift numerical diagnostic. The sharp flux and conditional horizon identities have additional exact rational controls in the main standard-library checker. They do not rerun the rotation curve or lensing fits, certify every physical premise, or provide continuum stability. The finite-length and NFW saved scores were reaggregated; the matched zero-length numerical control is a new conditional fit of the same observed rows, not a new observation or prospective prediction. The companion paired-table verifier reaggregates 153 galaxy scores and spot-check diagnostics without rerunning the underlying 3D solver. The fit figures show derived archived results under the original public inputs and selection assumptions; the core-ordering figure is a numerical illustration of the stated uniform-ball model. Plotting sources, small attributed galaxy figure-value tables and image provenance accompany this revision. The standard-library companion \texttt{simulate\_profile.py} evaluates the spherical Plummer force, unfiltered response, post-filtered and split-filtered radial curves for a user-supplied mass, scale radius and redshift. It uses numerical quadrature with explicit refinement diagnostics and keeps the same unsmoothed Newtonian baryon force in every curve. Its default flat matter--$\Lambda$ Hubble background and $H_0=67.4$ are explicit assumptions. This optional simulation is not an interval theorem, galaxy refit or general nonspherical model. No raw private research data is redistributed in this bundle. Public observational sources include SPARC \cite{sparc}, KiDS-1000 \cite{kids}, and the four published MUSE-DARK III summaries \cite{ciocan,logue}. No new independent THINGS or LITTLE THINGS map analysis is claimed. A separate verified-number ledger specifies the numerical checks and their scope.
 
 \begin{thebibliography}{99}
 \small\setlength{\itemsep}{1pt}
 \bibitem{arici} F. Arici, D. Becker, C. Ripken, F. Saueressig and W. D. van Suijlekom, Reflection positivity in higher derivative scalar theories, \href{https://arxiv.org/abs/1712.04308}{arXiv:1712.04308}.
 \bibitem{bessel} NIST Digital Library of Mathematical Functions, modified Bessel function integrals, Eq. 10.43.19, \href{https://dlmf.nist.gov/10.43.E19}{DLMF 10.43.19}.
 \bibitem{mond} M. Milgrom, Quasi-linear formulation of MOND, MNRAS 403 (2010), \href{https://arxiv.org/abs/0911.5464}{arXiv:0911.5464}.
-\bibitem{cud} P. Cuddeford, An analytic inversion for anisotropic spherical galaxies, MNRAS 253 (1991), 414.
+\bibitem{cud} P. Cuddeford, An analytic inversion for anisotropic spherical galaxies, MNRAS 253 (1991), 414, \href{https://doi.org/10.1093/mnras/253.3.414}{doi:10.1093/mnras/253.3.414}.
 \bibitem{ciotti} L. Ciotti and L. Morganti, Consistency criteria for generalized Cuddeford systems, MNRAS 401 (2010), \href{https://arxiv.org/abs/0909.2156}{arXiv:0909.2156}.
 \bibitem{taper} M. Baes, Self-consistent dynamical models with a finite extent V, \href{https://doi.org/10.1093/mnras/stag050}{MNRAS 546 (2026)}.
 \bibitem{an} J. An and N. Evans, A cusp slope--central anisotropy theorem, \href{https://arxiv.org/abs/astro-ph/0511686}{ApJ 642 (2006)}.
@@ -723,16 +763,16 @@ The companion standalone standard-library Python checker reproduces a synthetic 
 \bibitem{mistele} T. Mistele, S. McGaugh, F. Lelli, J. Schombert and P. Li, Indefinitely Flat Circular Velocities and the Baryonic Tully--Fisher Relation from Weak Lensing, ApJL 969, L3 (2024), \href{https://doi.org/10.3847/2041-8213/ad54b0}{doi:10.3847/2041-8213/ad54b0}.
 \bibitem{kids} M. Brouwer et al., The weak lensing radial acceleration relation, \href{https://doi.org/10.1051/0004-6361/202040108}{A\&A 650, A113 (2021)}.
 \bibitem{clash} Y. Tian et al., The radial acceleration relation in CLASH galaxy clusters, \href{https://arxiv.org/abs/2001.08340}{arXiv:2001.08340}.
-\bibitem{ciocan} B. I. Ciocan et al., MUSE-DARK III, A\&A 709, L16 (2026), \href{https://doi.org/10.1051/0004-6361/202659230}{doi:10.1051/0004-6361/202659230}.
-\bibitem{alcock} G. T. Alcock, MNRAS 551, stag1485 (2026), \href{https://doi.org/10.1093/mnras/stag1485}{doi:10.1093/mnras/stag1485}.
-\bibitem{logue} R. T. Logue, MNRAS 554(1), stag2202, \href{https://doi.org/10.1093/mnras/stag2202}{doi:10.1093/mnras/stag2202}, Tables 2 and 3.
+\bibitem{ciocan} B. I. Ciocan et al., MUSE-DARK III: The evolution of the radial acceleration relation at intermediate redshifts, A\&A 709, L16 (2026), \href{https://doi.org/10.1051/0004-6361/202659230}{doi:10.1051/0004-6361/202659230}.
+\bibitem{alcock} G. T. Alcock, Is the acceleration scale of the radial acceleration relation tracking the cosmic expansion rate?, MNRAS 551(4), stag1485 (2026), \href{https://doi.org/10.1093/mnras/stag1485}{doi:10.1093/mnras/stag1485}.
+\bibitem{logue} R. T. Logue, The radial acceleration relation scale from space--time product topology, MNRAS 554(1), stag2202 (2027 issue; online 17 November 2026), \href{https://doi.org/10.1093/mnras/stag2202}{doi:10.1093/mnras/stag2202}, Tables 2 and 3.
 \bibitem{jiang} K.-X. Jiang et al., Chin. Phys. Lett. 26, 070401 (2009), \href{https://arxiv.org/abs/0812.3006}{arXiv:0812.3006}.
 
 
 \bibitem{dutton} A. A. Dutton and A. V. Macci\`o, Cold dark matter haloes in the Planck era, MNRAS 441 (2014), 3359--3374, \href{https://doi.org/10.1093/mnras/stu742}{doi:10.1093/mnras/stu742}.
 \bibitem{eddington} A. S. Eddington, The distribution of stars in globular clusters, MNRAS 76 (1916), 572--585, \href{https://doi.org/10.1093/mnras/76.7.572}{doi:10.1093/mnras/76.7.572}.
 \bibitem{nfw} J. F. Navarro, C. S. Frenk and S. D. M. White, A universal density profile from hierarchical clustering, ApJ 490 (1997), 493--508, \href{https://doi.org/10.1086/304888}{doi:10.1086/304888}.
-\bibitem{desidr2} DESI Collaboration (M. Abdul Karim et al.), DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints (2025), \href{https://doi.org/10.1103/tr6y-kpc6}{Phys. Rev. D 112, 083515 (2025)}; \href{https://arxiv.org/abs/2503.14738}{arXiv:2503.14738}.
+\bibitem{desidr2} DESI Collaboration (M. Abdul-Karim et al.), DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints (2025), \href{https://doi.org/10.1103/tr6y-kpc6}{Phys. Rev. D 112, 083515 (2025)}; \href{https://arxiv.org/abs/2503.14738}{arXiv:2503.14738}.
 \bibitem{khronon} L. Blanchet and C. Skordis, Khronon-Tensor theory reproducing MOND and the cosmological model (2025), \href{https://arxiv.org/abs/2507.00912}{arXiv:2507.00912}; underlying theory \href{https://doi.org/10.1088/1475-7516/2024/11/040}{JCAP 11 (2024) 040}.
 \bibitem{superfluid} L. Berezhiani, G. Cintia, V. De Luca and J. Khoury, Superfluid Dark Matter, Physics Reports 1172 (2026), 1--72, \href{https://doi.org/10.1016/j.physrep.2026.02.001}{doi:10.1016/j.physrep.2026.02.001}; \href{https://arxiv.org/abs/2505.23900v2}{arXiv:2505.23900v2}.
 \bibitem{planck} Planck Collaboration, Planck 2018 results VI: Cosmological parameters (2020), \href{https://arxiv.org/abs/1807.06209}{arXiv:1807.06209}.

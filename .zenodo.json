@@ -1,0 +1,35 @@
+{
+  "title": "A Hubble-Scale Test of Dark Matter: Galactic Gravity, Halo Equilibria, and Formation Limits",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Abelli, Jason",
+      "orcid": "0009-0009-3321-6530",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "version": "1.2.5",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "SPARC",
+    "QUMOND",
+    "radial acceleration relation",
+    "MUSE-DARK III",
+    "KiDS-1000",
+    "biharmonic filter",
+    "Abel inversion"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25549236",
+      "relation": "isNewVersionOf",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/Jaybell31/hubble-scale-dark-matter",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}

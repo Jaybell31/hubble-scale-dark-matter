@@ -1,6 +1,6 @@
-# Follow-on addendum hooks and pre-deposit checklist
+# Follow-on addendum hooks and release boundaries
 
-## Version 2 hooks (prospective, not proved in v1.2.3)
+## Version 2 hooks (prospective, not proved in v1.2.5)
 1. Derive a causal covariant response, rest-space projector and stress-energy conservation from a validated continuum boundary-value system; specify the regime reproducing the static filter.
 2. Provide independently verified microscopic/quantum matching and a legitimate semiclassical limit fixing, or revising, the acceleration and smoothing coefficients; state all assumptions and normalization.
 3. Derive rather than assume metric potentials and lensing slip; independently test joint lensing, rotation curves and the full trace-free Solar tide.
@@ -13,8 +13,8 @@
 - [x] Prior-art attribution for QUMOND and equal-length higher-gradient operator; publicly resolvable references.
 - [x] No claim of a solved dark-matter problem, discovered particle, experimentally confirmed mechanism, unique background law or completed cross-scale derivation.
 - [x] Minimal standard-library verifier includes exact tolerance decisions, positive and broken measurement controls, and independent rational static response checks; outward compact-ball and projected split verification at both precision settings.
-- [ ] Authors approve final content, attribution, title, disclosures and manuscript interpretation; independent human technical read.
-- [ ] Confirm permissions for derived figures, data excerpts, software license and selected repository policies. Retain public dataset citations; do not redistribute private datasets or raw archives.
-- [ ] Select deposit license and venue, archive version 1.2.1 with checksums and a persistent DOI or timestamp, then put later results in versioned addenda. No registration, public deposit, or DOI has been made by this bundle.
+- [x] Author approved release of the final content. Independent human technical peer review remains a separate, unclaimed step.
+- [x] Preserve original survey citations and third-party image license notices in IMAGE_CREDITS.md. Do not redistribute private datasets or raw archives.
+- [x] Zenodo version DOI: https://doi.org/10.5281/zenodo.25554399; concept DOI: https://doi.org/10.5281/zenodo.25549235; previous v1.2.4: https://doi.org/10.5281/zenodo.25549236. Manuscript CC BY 4.0; author-written verification code MIT. Later results belong in versioned addenda.
 
 Original archival data, full model solver and independent prospective validation are not distributed by this minimal release. If a journal requires full raw-data-to-output reproducibility, build that separate reproducible public data pipeline and complete redistribution checks before submission. A published DOI certifies deposit/version provenance, not scientific correctness.
